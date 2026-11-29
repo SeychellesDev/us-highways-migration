@@ -65,7 +65,7 @@
                 <tr>
                     <td class="content text-dark small">5.22 mi<br><h4 class="small incr">+ 0.91 mi</h4></td>
                     <td class="content text-dark small">8.42 km<br><h4 class="small incr">+ 1.47 km</h4></td>
-                    <td class="content text-dark"><a href="../547.php">Monmouth CR 547 - Broadway</a>, West Long Branch, New Jersey 07764</td>
+                    <td class="content text-dark"><a href="../547.php">NJ CR 547 - Broadway</a>, West Long Branch, New Jersey 07764</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Route</td>
                 </tr>

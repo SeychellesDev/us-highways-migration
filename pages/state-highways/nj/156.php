@@ -29,7 +29,7 @@
                 <tr>
                     <td class="content text-dark small">0.59 mi<br><h4 class="small incr">+ 0.08 mi</h4></td>
                     <td class="content text-dark small">0.95 km<br><h4 class="small incr">+ 0.12 km</h4></td>
-                    <td class="content text-dark"><a href="../../secondary-roads/nj/524.php">Mercer CR 524 - Yardville-Allentown Rd</a>, Hamilton Township, New Jersey 08620</td>
+                    <td class="content text-dark"><a href="../../secondary-roads/nj/524.php">NJ CR 524 - Yardville-Allentown Rd</a>, Hamilton Township, New Jersey 08620</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>

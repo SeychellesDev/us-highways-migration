@@ -16,7 +16,7 @@
                 <tr>
                     <td class="content text-dark small">0.24 mi<br><h4 class="small incr">+ 0.24 mi</h4></td>
                     <td class="content text-dark small">0.39 km<br><h4 class="small incr">+ 0.39 km</h4></td>
-                    <td class="content text-dark"><a href="../543.php">Burlington CR 543 - W Main St (WB) / E Main St (EB)</a>, Mansfield, New Jersey 08022</td>
+                    <td class="content text-dark"><a href="../543.php">NJ CR 543 - W Main St (WB) / E Main St (EB)</a>, Mansfield, New Jersey 08022</td>
                     <td class="content text-dark">New York Ave, Mansfield, New Jersey 08022</td>
                     <td class="content text-dark"></td>
                 </tr>

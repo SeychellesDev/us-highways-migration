@@ -23,7 +23,7 @@
                 <tr>
                     <td class="content text-dark small">2.74 mi<br><h4 class="small incr">+ 0.98 mi</h4></td>
                     <td class="content text-dark small">4.40 km<br><h4 class="small incr">+ 1.57 km</h4></td>
-                    <td class="content text-dark"><a href="../520.php">Monmouth CR 520 - Newman Springs Rd</a>, Red Bank, New Jersey 07701</td>
+                    <td class="content text-dark"><a href="../520.php">NJ CR 520 - Newman Springs Rd</a>, Red Bank, New Jersey 07701</td>
                     <td class="content text-dark">Shrewsbury Ave, Red Bank, New Jersey 07701</td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -51,7 +51,7 @@
                 <tr>
                     <td class="content text-dark small">0.00 mi</td>
                     <td class="content text-dark small">0.00 km</td>
-                    <td class="content text-dark"><a href="../537.php">Monmouth CR 537 - Tinton Ave</a>, Tinton Falls, New Jersey 07724</td>
+                    <td class="content text-dark"><a href="../537.php">NJ CR 537 - Tinton Ave</a>, Tinton Falls, New Jersey 07724</td>
                     <td class="content text-dark">Navesink River Rd, Middletown Township, New Jersey 07748</td>
                     <td class="content text-dark">Start of Alternate Route</td>
                 </tr>
@@ -142,21 +142,21 @@
                 <tr>
                     <td class="content text-dark small">1.10 mi<br><h4 class="small incr">+ 0.14 mi</h4></td>
                     <td class="content text-dark small">1.77 km<br><h4 class="small incr">+ 0.22 km</h4></td>
-                    <td class="content text-dark"><a href="../520.php">Monmouth CR 520 - Rumson Rd</a>, Little Silver, New Jersey 07739 (WB)<br><a href="../520.php">Monmouth CR 520 - Rumson Rd</a> (concurrent with Monmouth CR 13B), Little Silver, New Jersey 07739</td>
+                    <td class="content text-dark"><a href="../520.php">NJ CR 520 - Rumson Rd</a>, Little Silver, New Jersey 07739 (WB)<br><a href="../520.php">NJ CR 520 - Rumson Rd</a> (concurrent with Monmouth CR 13B), Little Silver, New Jersey 07739</td>
                     <td class="content text-dark">Rumson Rd, Little Silver, New Jersey 07739</td>
-                    <td class="content text-dark">Start concurrency with Monmouth CR 520</td>
+                    <td class="content text-dark">Start concurrency with NJ CR 520</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">1.36 mi<br><h4 class="small incr">+ 0.26 mi</h4></td>
                     <td class="content text-dark small">2.19 km<br><h4 class="small incr">+ 0.42 km</h4></td>
-                    <td class="content text-dark">Monmouth CR 13B - Church St, Little Silver, New Jersey 07739 (WB)<br><a href="../520.php">Monmouth CR 520 - Rumson Rd</a> (concurrent with Monmouth CR 13B), Little Silver, New Jersey 07739</td>
+                    <td class="content text-dark">Monmouth CR 13B - Church St, Little Silver, New Jersey 07739</td>
                     <td class="content text-dark">Church St, Little Silver, New Jersey 07739</td>
-                    <td class="content text-dark">End concurrency with Monmouth CR 520</td>
+                    <td class="content text-dark">End concurrency with NJ CR 520</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">1.65 mi<br><h4 class="small incr">+ 0.29 mi</h4></td>
                     <td class="content text-dark small">2.66 km<br><h4 class="small incr">+ 0.47 km</h4></td>
-                    <td class="content text-dark">Monmouth CR 13B - Prospect Ave, Little Silver, New Jersey 07739 (WB)<br><a href="../520.php">Monmouth CR 520 - Rumson Rd</a> (concurrent with Monmouth CR 13B), Little Silver, New Jersey 07739</td>
+                    <td class="content text-dark">Monmouth CR 13B - Prospect Ave, Little Silver, New Jersey 07739</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Alternate Route</td>
                 </tr>

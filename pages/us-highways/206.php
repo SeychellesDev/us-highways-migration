@@ -37,7 +37,7 @@
                 <tr>
                     <td class="content text-dark small">9.19 mi<br><h4 class="small incr">+ 3.20 mi</h4></td>
                     <td class="content text-dark small">15.27 km<br><h4 class="small incr">+ 5.15 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/541.php">Burlington CR 541 - Stokes Rd</a>, Shamong, New Jersey 08088</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/541.php">NJ CR 541 - Stokes Rd</a>, Shamong, New Jersey 08088</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -65,7 +65,7 @@
                 <tr>
                     <td class="content text-dark small">14.52 mi<br><h4 class="small incr">+ 2.05 mi</h4></td>
                     <td class="content text-dark small">23.86 km<br><h4 class="small incr">+ 3.31 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/532.php">Burlington CR 532 - Medford Lakes Rd</a>, Tabernacle, New Jersey 08088</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/532.php">NJ CR 532 - Medford Lakes Rd</a>, Tabernacle, New Jersey 08088</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -121,7 +121,7 @@
                 <tr>
                     <td class="content text-dark small">23.21 mi<br><h4 class="small incr">+ 1.30 mi</h4></td>
                     <td class="content text-dark small">37.82 km<br><h4 class="small incr">+ 2.09 km</h4></td>
-                    <td class="content text-dark"><a href="../state-highways/nj/38.php">NJ-38 - S Pemberton Rd (WB)</a>, Southamton Township, New Jersey 08088<br><a href="../secondary-roads/nj/530.php">Burlington CR 530 - S Pemberton Rd (EB)</a>, Southampton Township, New Jersey 08088</td>
+                    <td class="content text-dark"><a href="../state-highways/nj/38.php">NJ-38 - S Pemberton Rd (WB)</a>, Southamton Township, New Jersey 08088<br><a href="../secondary-roads/nj/530.php">NJ CR 530 - S Pemberton Rd (EB)</a>, Southampton Township, New Jersey 08088</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -163,7 +163,7 @@
                 <tr>
                     <td class="content text-dark small">26.89 mi<br><h4 class="small incr">+ 0.12 mi</h4></td>
                     <td class="content text-dark small">43.74 km<br><h4 class="small incr">+ 0.19 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/537.php">Burlington CR 537 - Monmouth Rd</a>, Springfield, New Jersey 08041</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/537.php">NJ CR 537 - Monmouth Rd</a>, Springfield, New Jersey 08041</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -191,7 +191,7 @@
                 <tr>
                     <td class="content text-dark small">30.75 mi<br><h4 class="small incr">+ 0.25 mi</h4></td>
                     <td class="content text-dark small">49.97 km<br><h4 class="small incr">+ 0.41 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/543.php">Burlington CR 543 - W Main St</a>, Mansfield, New Jersey 08022</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/543.php">NJ CR 543 - W Main St</a>, Mansfield, New Jersey 08022</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -240,7 +240,7 @@
                 <tr>
                     <td class="content text-dark small">35.27 mi<br><h4 class="small incr">+ 1.13 mi</h4></td>
                     <td class="content text-dark small">55.43 km<br><h4 class="small incr">+ 1.82 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/545.php">Burlington CR 545 - Georgetown Rd (SB) / Farnsworth Ave (NB)</a>, Bordentown, New Jersey 08505</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/545.php">NJ CR 545 - Georgetown Rd (SB) / Farnsworth Ave (NB)</a>, Bordentown, New Jersey 08505</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -254,7 +254,7 @@
                 <tr>
                     <td class="content text-dark small">35.92 mi<br><h4 class="small incr">+ 0.18 mi</h4></td>
                     <td class="content text-dark small">56.48 km<br><h4 class="small incr">+ 0.29 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/528.php">Burlington CR 528 - Crosswicks St (WB) / Crosswicks Rd (EB)</a>, Bordentown, New Jersey 08505</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/528.php">NJ CR 528 - Crosswicks St (WB) / Crosswicks Rd (EB)</a>, Bordentown, New Jersey 08505</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -296,14 +296,14 @@
                 <tr>
                     <td class="content text-dark small">39.02 mi<br><h4 class="small incr">+ 0.23 mi</h4></td>
                     <td class="content text-dark small">61.93 km<br><h4 class="small incr">+ 0.34 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/524.php">Mercer CR 524 - S Broad St</a>, Hamilton Township, New Jersey 08619</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/524.php">NJ CR 524 - S Broad St</a>, Hamilton Township, New Jersey 08619</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">39.04 mi<br><h4 class="small incr">+ 0.02 mi</h4></td>
                     <td class="content text-dark small">61.96 km<br><h4 class="small incr">+ 0.03 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/524.php">Mercer CR 533 - White Horse Ave</a>, Hamilton Township, New Jersey 08619</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/524.php">NJ CR 533 - White Horse Ave</a>, Hamilton Township, New Jersey 08619</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -317,7 +317,7 @@
                 <tr>
                     <td class="content text-dark small">39.80 mi<br><h4 class="small incr">+ 0.72 mi</h4></td>
                     <td class="content text-dark small">63.19 km<br><h4 class="small incr">+ 1.16 km</h4></td>
-                    <td class="content text-dark"><a href="../interstates/auxiliary/denjpa-295.php">I-295 - Camden Fwy</a>, Hamilton Township, New Jersey 08619</td>
+                    <td class="content text-dark"><a href="../interstates/auxiliary/denjpa-295.php">I-295</a>, Hamilton Township, New Jersey 08619</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -394,7 +394,7 @@
                 <tr>
                     <td class="content text-dark small">45.54 mi<br><h4 class="small incr">+ 0.42 mi</h4></td>
                     <td class="content text-dark small">71.68 km<br><h4 class="small incr">+ 0.68 km</h4></td>
-                    <td class="content text-dark"><a href="#njus206spurme">US-206 - Lawrence Rd (SB)</a>, Lawrence Township, New Jersey 08648<br><a href="../secondary-roads/nj/583.php">Mercer CR 583 - Princeton Pike (NB)</a>, Lawrence Township, New Jersey 08648</td>
+                    <td class="content text-dark"><a href="#njus206spurme">US-206 - Lawrence Rd (SB)</a>, Lawrence Township, New Jersey 08648<br><a href="../secondary-roads/nj/583.php">NJ CR 583 - Princeton Pike (NB)</a>, Lawrence Township, New Jersey 08648</td>
                     <td class="content text-dark">Lawrence Rd, Lawrence Township, New Jersey 08648</td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -408,14 +408,14 @@
                 <tr>
                     <td class="content text-dark small">48.19 mi<br><h4 class="small incr">+ 1.00 mi</h4></td>
                     <td class="content text-dark small">77.94 km<br><h4 class="small incr">+ 1.61 km</h4></td>
-                    <td class="content text-dark"><a href="../interstates/auxiliary/denjpa-295.php">I-295 - Camden Fwy</a>, Lawrence Township, New Jersey 08648</td>
+                    <td class="content text-dark"><a href="../interstates/auxiliary/denjpa-295.php">I-295</a>, Lawrence Township, New Jersey 08648</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">48.50 mi<br><h4 class="small incr">+ 0.31 mi</h4></td>
                     <td class="content text-dark small">78.44 km<br><h4 class="small incr">+ 0.50 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/546.php">Mercer CR 546 - Lawrenceville-Pennington Rd (WB) / Franklin Corner Rd (EB)</a>, Lawrence Township, New Jersey 08648</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/546.php">NJ CR 546 - Lawrenceville-Pennington Rd (WB) / Franklin Corner Rd (EB)</a>, Lawrence Township, New Jersey 08648</td>
                     <td class="content text-dark">Main St, Lawrence Township, New Jersey 08648</td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -429,7 +429,7 @@
                 <tr>
                     <td class="content text-dark small">50.39 mi<br><h4 class="small incr">+ 0.68 mi</h4></td>
                     <td class="content text-dark small">81.48 km<br><h4 class="small incr">+ 1.09 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/569.php">Mercer CR 569 - Fackler Rd (SB) / Carter Rd (NB)</a>, Lawrence Township, New Jersey 08648</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/569.php">NJ CR 569 - Fackler Rd (SB) / Carter Rd (NB)</a>, Lawrence Township, New Jersey 08648</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -443,9 +443,9 @@
                 <tr>
                     <td class="content text-dark small">52.72 mi<br><h4 class="small incr">+ 0.94 mi</h4></td>
                     <td class="content text-dark small">85.23 km<br><h4 class="small incr">+ 1.51 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/533.php">Mercer CR 533 - Quaker Rd</a>, Princeton, New Jersey 08540</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/533.php">NJ CR 533 - Quaker Rd</a>, Princeton, New Jersey 08540</td>
                     <td class="content text-dark"></td>
-                    <td class="content text-dark">Start concurrency with Mercer CR 533</td>
+                    <td class="content text-dark">Start concurrency with NJ CR 533</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">53.36 mi<br><h4 class="small incr">+ 0.64 mi</h4></td>
@@ -480,19 +480,19 @@
                     <td class="content text-dark small">92.79 km<br><h4 class="small incr">+ 4.27 km</h4></td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Van Horne Rd, Montgomery, New Jersey 08558</td>
-                    <td class="content text-dark">End Mercer County<br>Start Somerset County<br>End concurrency with Mercer CR 533<br>Start concurrency wtih Somerset CR 533</td>
+                    <td class="content text-dark">End Mercer County<br>Start Somerset County<br>End concurrency with NJ CR 533<br>Start concurrency wtih NJ CR 533</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">58.29 mi<br><h4 class="small incr">+ 0.87 mi</h4></td>
                     <td class="content text-dark small">94.19 km<br><h4 class="small incr">+ 1.40 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/518.php">Somerset CR 518 - Georgetown-Franklin Tpke (WB) / Washington St (EB)</a>, Montgomery, New Jersey 08558</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/518.php">NJ CR 518 - Georgetown-Franklin Tpke (WB) / Washington St (EB)</a>, Montgomery, New Jersey 08558</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">59.16 mi<br><h4 class="small incr">+ 0.87 mi</h4></td>
                     <td class="content text-dark small">95.59 km<br><h4 class="small incr">+ 1.40 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/533.php">Somerset CR 533 - Bridgepoint Rd</a> (concurrent with <a href="../secondary-roads/nj/so/609.php">Somerset CR 609</a>), Montgomery, New Jersey 08558</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/533.php">NJ CR 533 - Bridgepoint Rd</a> (concurrent with <a href="../secondary-roads/nj/so/609.php">Somerset CR 609</a>), Montgomery, New Jersey 08558</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -541,7 +541,7 @@
                 <tr>
                     <td class="content text-dark small">65.51 mi<br><h4 class="small incr">+ 1.93 mi</h4></td>
                     <td class="content text-dark small">105.76 km<br><h4 class="small incr">+ 3.11 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/514.php">Somerset CR 514 - Amwell Rd</a>, Hillsborough Township, New Jersey 08844</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/514.php">NJ CR 514 - Amwell Rd</a>, Hillsborough Township, New Jersey 08844</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -674,7 +674,7 @@
                 <tr>
                     <td class="content text-dark small">79.09 mi<br><h4 class="small incr">+ 0.62 mi</h4></td>
                     <td class="content text-dark small">127.59 km<br><h4 class="small incr">+ 1.00 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/523.php">Somerset CR 523 - Lamington Rd</a>, Bedminster, New Jersey 07921</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/523.php">NJ CR 523 - Lamington Rd</a>, Bedminster, New Jersey 07921</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -695,7 +695,7 @@
                 <tr>
                     <td class="content text-dark small">82.42 mi<br><h4 class="small incr">+ 1.41 mi</h4></td>
                     <td class="content text-dark small">132.94 km<br><h4 class="small incr">+ 2.27 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/512.php">Somerset CR 512 - Pottersville Rd</a>, Peapack and Gladstone, New Jersey 07931</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/512.php">NJ CR 512 - Pottersville Rd</a>, Peapack and Gladstone, New Jersey 07931</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -863,16 +863,16 @@
                 <tr>
                     <td class="content text-dark small">103.78 mi<br><h4 class="small incr">+ 1.20 mi</h4></td>
                     <td class="content text-dark small">167.27 km<br><h4 class="small incr">+ 1.93 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/517.php">Sussex CR 517 - Brighton Ave</a>, Andover Township, New Jersey 07860</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/517.php">NJ CR 517 - Brighton Ave</a>, Andover Township, New Jersey 07860</td>
                     <td class="content text-dark"></td>
-                    <td class="content text-dark">Start concurrency with Sussex CR 517</td>
+                    <td class="content text-dark">Start concurrency with NJ CR 517</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">103.88 mi<br><h4 class="small incr">+ 0.10 mi</h4></td>
                     <td class="content text-dark small">167.44 km<br><h4 class="small incr">+ 0.17 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/517.php">Sussex CR 517 - Lenape Rd</a>, Andover Township, New Jersey 07860</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/517.php">NJ CR 517 - Lenape Rd</a>, Andover Township, New Jersey 07860</td>
                     <td class="content text-dark"></td>
-                    <td class="content text-dark">End concurrency with Sussex CR 517</td>
+                    <td class="content text-dark">End concurrency with NJ CR 517</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">104.50 mi<br><h4 class="small incr">+ 0.62 mi</h4></td>
@@ -940,16 +940,16 @@
                 <tr>
                     <td class="content text-dark small">109.76 mi<br><h4 class="small incr">+ 0.10 mi</h4></td>
                     <td class="content text-dark small">176.91 km<br><h4 class="small incr">+ 0.16 km</h4></td>
-                    <td class="content text-dark"><a href="../state-highways/nj/94.php">NJ-94 - High St</a> (concurrent with <a href="../secondary-roads/nj/519.php">Sussex CR 519</a>), Newton, New Jersey 07860</td>
+                    <td class="content text-dark"><a href="../state-highways/nj/94.php">NJ-94 - High St</a> (concurrent with <a href="../secondary-roads/nj/519.php">NJ CR 519</a>), Newton, New Jersey 07860</td>
                     <td class="content text-dark">Water St, Newton, New Jersey 07860</td>
-                    <td class="content text-dark">Start concurrency with NJ-94 & Sussex CR 519</td>
+                    <td class="content text-dark">Start concurrency with NJ-94 & NJ CR 519</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">109.80 mi<br><h4 class="small incr">+ 0.04 mi</h4></td>
                     <td class="content text-dark small">176.97 km<br><h4 class="small incr">+ 0.06 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/519.php">Sussex CR 519 - Mill St</a>, Newton, New Jersey 07860</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/519.php">NJ CR 519 - Mill St</a>, Newton, New Jersey 07860</td>
                     <td class="content text-dark"></td>
-                    <td class="content text-dark">End concurrency with Sussex CR 519</td>
+                    <td class="content text-dark">End concurrency with NJ CR 519</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">110.26 mi<br><h4 class="small incr">+ 0.46 mi</h4></td>
@@ -989,7 +989,7 @@
                 <tr>
                     <td class="content text-dark small">114.60 mi<br><h4 class="small incr">+ 0.71 mi</h4></td>
                     <td class="content text-dark small">184.70 km<br><h4 class="small incr">+ 1.15 km</h4></td>
-                    <td class="content text-dark"><a href="../state-highways/nj/15.php">NJ-15 - Lafayette Rd (EB)</a>, Frankford Township, 07822<br><a href="../secondary-roads/nj/565.php">Sussex CR 565 - Ross Corner Sussex Rd (NB)</a>, Frankford Township, New Jersey 07822</td>
+                    <td class="content text-dark"><a href="../state-highways/nj/15.php">NJ-15 - Lafayette Rd (EB)</a>, Frankford Township, 07822<br><a href="../secondary-roads/nj/565.php">NJ CR 565 - Ross Corner Sussex Rd (NB)</a>, Frankford Township, New Jersey 07822</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -1010,7 +1010,7 @@
                 <tr>
                     <td class="content text-dark small">116.93 mi<br><h4 class="small incr">+ 0.10 mi</h4></td>
                     <td class="content text-dark small">188.45 km<br><h4 class="small incr">+ 0.17 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/519.php">Sussex CR 519 - Newton Ave</a>, Branchburg, New Jersey 07826</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/519.php">NJ CR 519 - Newton Ave</a>, Branchburg, New Jersey 07826</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -1059,9 +1059,9 @@
                 <tr>
                     <td class="content text-dark small">120.19 mi<br><h4 class="small incr">+ 0.88 mi</h4></td>
                     <td class="content text-dark small">193.53 km<br><h4 class="small incr">+ 1.41 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/521.php">Sussex CR 521 - W Owassa Tpke</a>, Frankford Township, New Jersey 07822</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/521.php">NJ CR 521 - W Owassa Tpke</a>, Frankford Township, New Jersey 07822</td>
                     <td class="content text-dark"></td>
-                    <td class="content text-dark">Start concurrency with Sussex CR 521</td>
+                    <td class="content text-dark">Start concurrency with NJ CR 521</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">120.69 mi<br><h4 class="small incr">+ 0.50 mi</h4></td>
@@ -1080,7 +1080,7 @@
                 <tr>
                     <td class="content text-dark small">122.54 mi<br><h4 class="small incr">+ 1.70 mi</h4></td>
                     <td class="content text-dark small">197.31 km<br><h4 class="small incr">+ 2.73 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/560.php">Sussex CR 560 - Tuttles Corner Dingmans Rd</a>, Sandyston Township, New Jersey 07826</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/560.php">NJ CR 560 - Tuttles Corner Dingmans Rd</a>, Sandyston Township, New Jersey 07826</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -1136,9 +1136,9 @@
                 <tr>
                     <td class="content text-dark small">129.83 mi<br><h4 class="small incr">+ 0.75 mi</h4></td>
                     <td class="content text-dark small">208.99 km<br><h4 class="small incr">+ 1.21 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/su/650.php">Sussex CR 650 - Deckertown Tpke (EB)</a>, Montague Township, New Jersey 07827<br><a href="../secondary-roads/nj/521.php">Sussex CR 521 - River Rd (NB)</a>, Montague Township, New Jersey 07827</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/su/650.php">Sussex CR 650 - Deckertown Tpke (EB)</a>, Montague Township, New Jersey 07827<br><a href="../secondary-roads/nj/521.php">NJ CR 521 - River Rd (NB)</a>, Montague Township, New Jersey 07827</td>
                     <td class="content text-dark"></td>
-                    <td class="content text-dark">End concurrency with Sussex CR 521</td>
+                    <td class="content text-dark">End concurrency with NJ CR 521</td>
                 </tr>
                 </tbody>
                 <tbody id="paus206">
@@ -1229,7 +1229,7 @@
                 <tr>
                     <td class="content text-dark small">0.65 mi<br><h4 class="small incr">+ 0.29 mi</h4></td>
                     <td class="content text-dark small">1.05 km<br><h4 class="small incr">+ 0.47 km</h4></td>
-                    <td class="content text-dark"><a href="#njus206">US-206 - Princeton Ave (SB) / Lawrence Rd (NB)</a>, Lawrence Township, New Jersey 08648<br><a href="../secondary-roads/nj/583.php">Mercer CR 583 - Princeton Pike (NB)</a>, Lawrence Township, New Jersey 08648</td>
+                    <td class="content text-dark"><a href="#njus206">US-206 - Princeton Ave (SB) / Lawrence Rd (NB)</a>, Lawrence Township, New Jersey 08648<br><a href="../secondary-roads/nj/583.php">NJ CR 583 - Princeton Pike (NB)</a>, Lawrence Township, New Jersey 08648</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Spur</td>
                 </tr>
@@ -1249,7 +1249,7 @@
                 <tr>
                     <td class="content text-dark small">2.22 mi<br><h4 class="small incr">+ 2.22 mi</h4></td>
                     <td class="content text-dark small">3.57 km<br><h4 class="small incr">+ 3.57 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/514.php">Somerset CR 514 - Amwell Rd</a>, Hillsborough Township, New Jersey 08844</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/514.php">NJ CR 514 - Amwell Rd</a>, Hillsborough Township, New Jersey 08844</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>

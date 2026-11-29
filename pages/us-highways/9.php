@@ -516,7 +516,7 @@
                 <tr>
                     <td class="content text-dark small">67.13 mi<br><h4 class="small incr">+ 0.58 mi</h4></td>
                     <td class="content text-dark small">107.96 km<br><h4 class="small incr">+ 0.94 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/550.php">Cape May CR 550 - Woodbine Ocean View Rd</a>, Dennis, New Jersey 08210</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/550.php">NJ CR 550 - Woodbine Ocean View Rd</a>, Dennis, New Jersey 08210</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -600,7 +600,7 @@
                 <tr>
                     <td class="content text-dark small">78.62 mi<br><h4 class="small incr">+ 0.27 mi</h4></td>
                     <td class="content text-dark small">126.44 km<br><h4 class="small incr">+ 0.44 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/559.php">Atlantic CR 559 - Mays Landing Rd</a>, Somers Point, New Jersey 08244</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/559.php">NJ CR 559 - Mays Landing Rd</a>, Somers Point, New Jersey 08244</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -642,7 +642,7 @@
                 <tr>
                     <td class="content text-dark small">84.24 mi<br><h4 class="small incr">+ 0.48 mi</h4></td>
                     <td class="content text-dark small">135.47 km<br><h4 class="small incr">+ 0.77 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/563.php">Atlantic CR 563 - Tilton Rd</a>, Northfield, New Jersey 08225</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/563.php">NJ CR 563 - Tilton Rd</a>, Northfield, New Jersey 08225</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -754,7 +754,7 @@
                 <tr>
                     <td class="content text-dark small">91.00 mi<br><h4 class="small incr">+ 1.04 mi</h4></td>
                     <td class="content text-dark small">146.36 km<br><h4 class="small incr">+ 1.67 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/561.php">Atlantic CR 561 - Jimmie Leeds Rd</a>, Galloway, New Jersey 08205</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/561.php">NJ CR 561 - Jimmie Leeds Rd</a>, Galloway, New Jersey 08205</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -768,14 +768,14 @@
                 <tr>
                     <td class="content text-dark small">93.76 mi<br><h4 class="small incr">+ 1.11 mi</h4></td>
                     <td class="content text-dark small">150.81 km<br><h4 class="small incr">+ 1.79 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/561.php#njcr561bypat">Atlantic CR 561 Bypass - Smithville Blvd</a>, Galloway, New Jersey 08205</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/561.php#njcr561bypat">NJ CR 561 Bypass - Smithville Blvd</a>, Galloway, New Jersey 08205</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">94.23 mi<br><h4 class="small incr">+ 0.47 mi</h4></td>
                     <td class="content text-dark small">151.56 km<br><h4 class="small incr">+ 0.75 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/561.php#561a">Atlantic CR 561 Alternate - E Moss Mill Rd</a>, Galloway, New Jersey 08205</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/561.php#561a">NJ CR 561 Alternate - E Moss Mill Rd</a>, Galloway, New Jersey 08205</td>
                     <td class="content text-dark">N New York Rd, Galloway, New Jersey 08205</td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -803,7 +803,7 @@
                 <tr>
                     <td class="content text-dark small">97.71 mi<br><h4 class="small incr">+ 0.69 mi</h4></td>
                     <td class="content text-dark small">157.15 km<br><h4 class="small incr">+ 1.10 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/575.php">Atlantic CR 575 - Chestnut Neck Rd</a>, Port Republic, New Jersey 08241</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/575.php">NJ CR 575 - Chestnut Neck Rd</a>, Port Republic, New Jersey 08241</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -831,7 +831,7 @@
                 <tr>
                     <td class="content text-dark small">101.77 mi<br><h4 class="small incr">+ 1.03 mi</h4></td>
                     <td class="content text-dark small">163.68 km<br><h4 class="small incr">+ 1.66 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/542.php">Burlington CR 542 - Hammonton Rd</a>, Bass River, New Jersey 08087</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/542.php">NJ CR 542 - Hammonton Rd</a>, Bass River, New Jersey 08087</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -887,7 +887,7 @@
                 <tr>
                     <td class="content text-dark small">108.38 mi<br><h4 class="small incr">+ 0.07 mi</h4></td>
                     <td class="content text-dark small">174.31 km<br><h4 class="small incr">+ 0.11 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/539.php">Ocean CR 539 - N Green St (NB)</a>, Tuckerton, New Jersey 08087<br><a href="../secondary-roads/nj/oc/603.php">Ocean CR 603 - S Green St, Tuckerton, New Jersey 08087</a>, Tuckerton, New Jersey 08087</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/539.php">NJ CR 539 - N Green St (NB)</a>, Tuckerton, New Jersey 08087<br><a href="../secondary-roads/nj/oc/603.php">Ocean CR 603 - S Green St, Tuckerton, New Jersey 08087</a>, Tuckerton, New Jersey 08087</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -936,7 +936,7 @@
                 <tr>
                     <td class="content text-dark small">120.85 mi<br><h4 class="small incr">+ 1.75 mi</h4></td>
                     <td class="content text-dark small">194.38 km<br><h4 class="small incr">+ 2.82 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/554.php">Ocean CR 554 - W Bay Ave (WB)</a>, Barnegat Township, New Jersey 08005<br><a href="../secondary-roads/nj/oc/609.php">Ocean CR 609 - E Bay Ave (EB)</a>, Barnegat, New Jersey 08005</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/554.php">NJ CR 554 - W Bay Ave (WB)</a>, Barnegat Township, New Jersey 08005<br><a href="../secondary-roads/nj/oc/609.php">Ocean CR 609 - E Bay Ave (EB)</a>, Barnegat, New Jersey 08005</td>
                     <td class="content text-dark">N Main St, Barnegat Township, New Jersey 08005</td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -964,7 +964,7 @@
                 <tr>
                     <td class="content text-dark small">123.90 mi<br><h4 class="small incr">+ 0.45 mi</h4></td>
                     <td class="content text-dark small">199.28 km<br><h4 class="small incr">+ 0.72 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/532.php">Ocean CR 532 - Wells Mills Rd (WB)</a>, Ocean Township, New Jersey 08758<br><a href="../secondary-roads/nj/oc/612.php">Ocean CR 612 - Bryant Rd</a>, Ocean Township, New Jersey 08758</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/532.php">NJ CR 532 - Wells Mills Rd (WB)</a>, Ocean Township, New Jersey 08758<br><a href="../secondary-roads/nj/oc/612.php">Ocean CR 612 - Bryant Rd</a>, Ocean Township, New Jersey 08758</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -1048,7 +1048,7 @@
                 <tr>
                     <td class="content text-dark small">136.62 mi<br><h4 class="small incr">+ 0.54 mi</h4></td>
                     <td class="content text-dark small">219.76 km<br><h4 class="small incr">+ 0.86 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/530.php">Ocean CR 530 - Dover Rd</a>, South Toms River, New Jersey 08757</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/530.php">NJ CR 530 - Dover Rd</a>, South Toms River, New Jersey 08757</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -1076,7 +1076,7 @@
                 <tr>
                     <td class="content text-dark small">137.57 mi<br><h4 class="small incr">+ 0.46 mi</h4></td>
                     <td class="content text-dark small">221.29 km<br><h4 class="small incr">+ 0.74 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/527.php">Ocean CR 527 - Lakehurst Rd</a>, Toms River, New Jersey 08753</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/527.php">NJ CR 527 - Lakehurst Rd</a>, Toms River, New Jersey 08753</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Exit 81</td>
                 </tr>
@@ -1104,7 +1104,7 @@
                 <tr>
                     <td class="content text-dark small">140.34 mi<br><h4 class="small incr">+ 0.14 mi</h4></td>
                     <td class="content text-dark small">225.76 km<br><h4 class="small incr">+ 0.23 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/571.php">Ocean CR 571 - Indian Head Rd</a>, Toms River, New Jersey 08753</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/571.php">NJ CR 571 - Indian Head Rd</a>, Toms River, New Jersey 08753</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -1118,7 +1118,7 @@
                 <tr>
                     <td class="content text-dark small">143.02 mi<br><h4 class="small incr">+ 1.50 mi</h4></td>
                     <td class="content text-dark small">230.06 km<br><h4 class="small incr">+ 2.41 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/571.php">Ocean CR 542 - Cox Cro Rd</a>, Toms River, New Jersey 08753</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/571.php">NJ CR 542 - Cox Cro Rd</a>, Toms River, New Jersey 08753</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -1160,9 +1160,9 @@
                 <tr>
                     <td class="content text-dark small">146.96 mi<br><h4 class="small incr">+ 0.86 mi</h4></td>
                     <td class="content text-dark small">236.40 km<br><h4 class="small incr">+ 1.38 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/528.php">Ocean CR 528 - Central Ave (WB) / Hurley Ave (EB)</a>, Lakewood, New Jersey 08701<br><a href="../secondary-roads/nj/547.php">Ocean CR 547 - Central Ave (WB) / Madison Ave (NB)</a>, Lakewood, New Jersey 08701</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/528.php">NJ CR 528 - Central Ave (WB) / Hurley Ave (EB)</a>, Lakewood, New Jersey 08701<br><a href="../secondary-roads/nj/547.php">NJ CR 547 - Central Ave (WB) / Madison Ave (NB)</a>, Lakewood, New Jersey 08701</td>
                     <td class="content text-dark">Madison Ave, Lakewood, New Jersey 08701</td>
-                    <td class="content text-dark">Start concurrency with Ocean CR 547</td>
+                    <td class="content text-dark">Start concurrency with NJ CR 547</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">147.21 mi<br><h4 class="small incr">+ 0.25 mi</h4></td>
@@ -1174,14 +1174,14 @@
                 <tr>
                     <td class="content text-dark small">147.76 mi<br><h4 class="small incr">+ 0.55 mi</h4></td>
                     <td class="content text-dark small">237.68 km<br><h4 class="small incr">+ 0.88 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/547.php">Ocean CR 547 - Eighth Ave</a>, Lakewood, New Jersey 08701</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/547.php">NJ CR 547 - Eighth Ave</a>, Lakewood, New Jersey 08701</td>
                     <td class="content text-dark"></td>
-                    <td class="content text-dark">End concurrency with Ocean CR 547</td>
+                    <td class="content text-dark">End concurrency with NJ CR 547</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">148.35 mi<br><h4 class="small incr">+ 0.59 mi</h4></td>
                     <td class="content text-dark small">238.62 km<br><h4 class="small incr">+ 0.94 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/526.php">Ocean CR 526 - W County Line Rd (WB) / E County Line Rd (EB)</a>, Lakewood, New Jersey 08701</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/526.php">NJ CR 526 - W County Line Rd (WB) / E County Line Rd (EB)</a>, Lakewood, New Jersey 08701</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -1216,7 +1216,7 @@
                 <tr>
                     <td class="content text-dark small">156.83 mi<br><h4 class="small incr">+ 0.45 mi</h4></td>
                     <td class="content text-dark small">252.26 km<br><h4 class="small incr">+ 0.72 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/524.php">Monmouth CR 524 - Elton-Adelphia Rd</a>, Freehold Township, New Jersey 07728</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/524.php">NJ CR 524 - Elton-Adelphia Rd</a>, Freehold Township, New Jersey 07728</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -1244,7 +1244,7 @@
                 <tr>
                     <td class="content text-dark small">159.24 mi<br><h4 class="small incr">+ 0.19 mi</h4></td>
                     <td class="content text-dark small">256.15 km<br><h4 class="small incr">+ 0.31 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/537.php">Monmouth CR 537 - W Main St</a>, Freehold, New Jersey 07728</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/537.php">NJ CR 537 - W Main St</a>, Freehold, New Jersey 07728</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -1265,7 +1265,7 @@
                 <tr>
                     <td class="content text-dark small">160.38 mi<br><h4 class="small incr">+ 0.56 mi</h4></td>
                     <td class="content text-dark small">257.99 km<br><h4 class="small incr">+ 0.91 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/522.php">Monmouth CR 522 - Freehold-Englishtown Rd</a>, Freehold Township, New Jersey 07728</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/522.php">NJ CR 522 - Freehold-Englishtown Rd</a>, Freehold Township, New Jersey 07728</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -1293,7 +1293,7 @@
                 <tr>
                     <td class="content text-dark small">166.46 mi<br><h4 class="small incr">+ 1.69 mi</h4></td>
                     <td class="content text-dark small">267.77 km<br><h4 class="small incr">+ 2.72 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/520.php">Monmouth CR 520 - Robertsville Rd (WB) / Newman Springs Rd (EB)</a>, Marlboro Township, New Jersey 07746</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/520.php">NJ CR 520 - Robertsville Rd (WB) / Newman Springs Rd (EB)</a>, Marlboro Township, New Jersey 07746</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -1321,7 +1321,7 @@
                 <tr>
                     <td class="content text-dark small">169.89 mi<br><h4 class="small incr">+ 2.29 mi</h4></td>
                     <td class="content text-dark small">273.26 km<br><h4 class="small incr">+ 3.68 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/516.php">Middlesex CR 516 - Old Bridge Matawan Rd</a>, Old Bridge, New Jersey 08857</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/516.php">NJ CR 516 - Old Bridge Matawan Rd</a>, Old Bridge, New Jersey 08857</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -1447,7 +1447,7 @@
                 <tr>
                     <td class="content text-dark small">180.67 mi<br><h4 class="small incr">+ 0.44 mi</h4></td>
                     <td class="content text-dark small">290.61 km<br><h4 class="small incr">+ 0.71 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/514.php">Middlesex CR 514 - Main St</a>, Woodbridge Township, New Jersey 07095</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/514.php">NJ CR 514 - Main St</a>, Woodbridge Township, New Jersey 07095</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -1503,7 +1503,7 @@
                 <tr>
                     <td class="content text-dark small">184.65 mi<br><h4 class="small incr">+ 0.13 mi</h4></td>
                     <td class="content text-dark small">297.02 km<br><h4 class="small incr">+ 0.20 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/514.php">Union CR 514 - Lawrence St</a>, Rahway, New Jersey, 07065</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/514.php">NJ CR 514 - Lawrence St</a>, Rahway, New Jersey, 07065</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -1950,7 +1950,7 @@
                 <tr>
                     <td class="content text-dark small">211.30 mi<br><h4 class="small incr">+ 0.23 mi</h4></td>
                     <td class="content text-dark small">339.91 km<br><h4 class="small incr">+ 0.37 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/505.php">Bergen CR 505 - Hudson Terr</a>, Fort Lee, New Jersey 07024</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/505.php">NJ CR 505 - Hudson Terr</a>, Fort Lee, New Jersey 07024</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -4765,7 +4765,7 @@
                         <td class="content text-dark small">3.43 km<br><h4 class="small incr">+ 1.93 km</h4></td>
                         <td class="content text-dark small">2.13 mi<br><h4 class="small incr">+ 1.20 mi</h4></td>
                         <td class="content text-dark small">3.43 km<br><h4 class="small incr">+ 1.93 km</h4></td>
-                        <td class="content text-dark"><a href="../secondary-roads/nj/505.php">Bergen CR 505 - E Palisade Ave</a>, Englewood Cliffs, New Jersey 07632</td>
+                        <td class="content text-dark"><a href="../secondary-roads/nj/505.php">NJ CR 505 - E Palisade Ave</a>, Englewood Cliffs, New Jersey 07632</td>
                         <td class="content text-dark"></td>
                         <td class="content text-dark"></td>
                     </tr>

@@ -51,7 +51,7 @@
                 <tr>
                     <td class="content text-dark small">3.91 mi<br><h4 class="small incr">+ 0.52 mi</h4></td>
                     <td class="content text-dark small">6.30 km<br><h4 class="small incr">+ 0.84 km</h4></td>
-                    <td class="content text-dark"><a href="../520.php">Monmouth CR 520 - Newman Springs Rd</a>, Holmdel, New Jersey 07733</td>
+                    <td class="content text-dark"><a href="../520.php">NJ CR 520 - Newman Springs Rd</a>, Holmdel, New Jersey 07733</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>

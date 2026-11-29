@@ -9,7 +9,7 @@
                 <tr>
                     <td class="content text-dark small">0.00 mi</td>
                     <td class="content text-dark small">0.00 km</td>
-                    <td class="content text-dark"><a href="../520.php">Monmouth CR 537 - Broadway</a>, West Long Branch, New Jersey 07764</td>
+                    <td class="content text-dark"><a href="../520.php">NJ CR 537 - Broadway</a>, West Long Branch, New Jersey 07764</td>
                     <td class="content text-dark">Oceanport Ave, West Long Branch, New Jersey 07764</td>
                     <td class="content text-dark">Start of Route</td>
                 </tr>
@@ -44,7 +44,7 @@
                 <tr>
                     <td class="content text-dark small">2.06 mi<br><h4 class="small incr">+ 0.75 mi</h4></td>
                     <td class="content text-dark small">3.34 km<br><h4 class="small incr">+ 1.21 km</h4></td>
-                    <td class="content text-dark"><a href="../537.php#njcr537spurmo">Monmouth CR 537 Spur - Hildreth Ave</a>, Oceanport, New Jersey 07757</td>
+                    <td class="content text-dark"><a href="../537.php#njcr537spurmo">NJ CR 537 Spur - Hildreth Ave</a>, Oceanport, New Jersey 07757</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -65,16 +65,16 @@
                 <tr>
                     <td class="content text-dark small">3.64 mi<br><h4 class="small incr">+ 0.84 mi</h4></td>
                     <td class="content text-dark small">5.89 km<br><h4 class="small incr">+ 1.36 km</h4></td>
-                    <td class="content text-dark"><a href="../520.php">Monmouth CR 520 - Rumson Rd</a>, Little Silver, New Jersey 07739</td>
+                    <td class="content text-dark"><a href="../520.php">NJ CR 520 - Rumson Rd</a>, Little Silver, New Jersey 07739</td>
                     <td class="content text-dark"></td>
-                    <td class="content text-dark">Start concurrency with Monmouth CR 520</td>
+                    <td class="content text-dark">Start concurrency with NJ CR 520</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">3.97 mi<br><h4 class="small incr">+ 0.33 mi</h4></td>
                     <td class="content text-dark small">6.43 km<br><h4 class="small incr">+ 0.54 km</h4></td>
-                    <td class="content text-dark"><a href="../520.php">Monmouth CR 520 - Pinckney Rd</a>, Little Silver, New Jersey 07739</td>
+                    <td class="content text-dark"><a href="../520.php">NJ CR 520 - Pinckney Rd</a>, Little Silver, New Jersey 07739</td>
                     <td class="content text-dark"></td>
-                    <td class="content text-dark">End concurrency with Monmouth CR 520</td>
+                    <td class="content text-dark">End concurrency with NJ CR 520</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">4.14 mi<br><h4 class="small incr">+ 0.17 mi</h4></td>
@@ -100,7 +100,7 @@
                 <tr>
                     <td class="content text-dark small">5.22 mi<br><h4 class="small incr">+ 0.47 mi</h4></td>
                     <td class="content text-dark small">8.44 km<br><h4 class="small incr">+ 0.76 km</h4></td>
-                    <td class="content text-dark"><a href="../520.php">Monmouth CR 520 - Pinckney Rd</a>, Red Bank, New Jersey 07701</td>
+                    <td class="content text-dark"><a href="../520.php">NJ CR 520 - Pinckney Rd</a>, Red Bank, New Jersey 07701</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Route</td>
                 </tr>

@@ -9,15 +9,15 @@
                 <tr>
                     <td class="content text-dark small">0.00 mi</td>
                     <td class="content text-dark small">0.00 km</td>
-                    <td class="content text-dark"><a href="../../../state-highways/nj/35.php">NJ-35</a>, Neptune, New Jersey 07753</td>
-                    <td class="content text-dark">Steiner Ave, Neptune, New Jersey 07753</td>
+                    <td class="content text-dark"><a href="../../../state-highways/nj/35.php">NJ-35</a>, Neptune City, New Jersey 07753</td>
+                    <td class="content text-dark">Steiner Ave, Neptune City, New Jersey 07753</td>
                     <td class="content text-dark">Start of Route</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">0.47 mi<br><h4 class="small incr">+ 0.47 mi</h4></td>
                     <td class="content text-dark small">0.75 km<br><h4 class="small incr">+ 0.75 km</h4></td>
                     <td class="content text-dark"></td>
-                    <td class="content text-dark">Atkins Ave, Neptune, New Jersey 07753</td>
+                    <td class="content text-dark">Atkins Ave, Neptune City, New Jersey 07753</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>

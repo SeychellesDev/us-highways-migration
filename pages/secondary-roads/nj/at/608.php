@@ -58,14 +58,14 @@
                 <tr>
                     <td class="content text-dark small">2.70 mi<br><h4 class="small incr">+ 0.39 mi</h4></td>
                     <td class="content text-dark small">4.32 km<br><h4 class="small incr">+ 0.62 km</h4></td>
-                    <td class="content text-dark"><a href="../585.php">Atlantic CR 585 - S Main St (SB) / N Main St (NB)</a>, Pleasantville, New Jersey 08232</td>
+                    <td class="content text-dark"><a href="../585.php">NJ CR 585 - S Main St (SB) / N Main St (NB)</a>, Pleasantville, New Jersey 08232</td>
                     <td class="content text-dark">E Washington Ave, Pleasantville, New Jersey 08232</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">2.86 mi<br><h4 class="small incr">+ 0.16 mi</h4></td>
                     <td class="content text-dark small">4.58 km<br><h4 class="small incr">+ 0.26 km</h4></td>
-                    <td class="content text-dark"><a href="../563.php">Atlantic CR 563 - Tilton Rd</a>, Pleasantville, New Jersey 08232</td>
+                    <td class="content text-dark"><a href="../563.php">NJ CR 563 - Tilton Rd</a>, Pleasantville, New Jersey 08232</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Route</td>
                 </tr>

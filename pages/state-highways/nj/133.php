@@ -30,7 +30,7 @@
                 <tr>
                     <td class="content text-dark small">2.06 mi<br><h4 class="small incr">+ 0.89 mi</h4></td>
                     <td class="content text-dark small">3.32 km<br><h4 class="small incr">+ 1.43 km</h4></td>
-                    <td class="content text-dark"><a href="../../secondary-roads/nj/539.php">Mercer CR 539 - N Main St</a>, East Windsor, New Jersey 08520</td>
+                    <td class="content text-dark"><a href="../../secondary-roads/nj/539.php">NJ CR 539 - N Main St</a>, East Windsor, New Jersey 08520</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>

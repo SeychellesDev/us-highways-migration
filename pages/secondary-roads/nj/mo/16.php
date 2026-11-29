@@ -23,7 +23,7 @@
                 <tr>
                     <td class="content text-dark small">1.10 mi<br><h4 class="small incr">+ 0.65 mi</h4></td>
                     <td class="content text-dark small">1.78 km<br><h4 class="small incr">+ 1.05 km</h4></td>
-                    <td class="content text-dark"><a href="../547.php">Monmouth CR 547 - Shafto Rd</a>, Tinton Falls, New Jersey 07724</td>
+                    <td class="content text-dark"><a href="../547.php">NJ CR 547 - Shafto Rd</a>, Tinton Falls, New Jersey 07724</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>

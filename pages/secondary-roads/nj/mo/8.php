@@ -86,14 +86,14 @@
             <?php include "../../../../static/endtable.php"; ?>
             <hr>
             <h1 class="header" id="njcr8amo">Monmouth County Route 8A</h1>
-            <h2 class="content text-dark">New Jersey Monmouth County Route 8A (Monmouth CR 8A) is an auxiliary route of Monmouth CR 8. It is 3.58 mi, or 5.77 km, long and connects Monmouth CR 520 in Rumson to the Atlantic Highlands.</h2>
+            <h2 class="content text-dark">New Jersey Monmouth County Route 8A (Monmouth CR 8A) is an auxiliary route of Monmouth CR 8. It is 3.58 mi, or 5.77 km, long and connects NJ CR 520 in Rumson to the Atlantic Highlands.</h2>
             <h4 class="content text-dark">Note: Mile and Kilometer measurements may not be exact.</h4>
             
             <?php include "../../../../static/table.php"; ?>
                 <tr>
                     <td class="content text-dark small">0.00 mi</td>
                     <td class="content text-dark small">0.00 km</td>
-                    <td class="content text-dark"><a href="../520.php">Monmouth CR 520 - Rumson Rd</a>, Rumson, New Jersey 07760</td>
+                    <td class="content text-dark"><a href="../520.php">NJ CR 520 - Rumson Rd</a>, Rumson, New Jersey 07760</td>
                     <td class="content text-dark">Bingham Ave, Rumson, New Jersey 07760</td>
                     <td class="content text-dark">Start of Alternate Route</td>
                 </tr>

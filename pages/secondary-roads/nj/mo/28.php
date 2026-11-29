@@ -23,7 +23,7 @@
                 <tr>
                     <td class="content text-dark small">0.80 mi<br><h4 class="small incr">+ 0.14 mi</h4></td>
                     <td class="content text-dark small">1.29 km<br><h4 class="small incr">+ 0.22 km</h4></td>
-                    <td class="content text-dark"><a href="../524.php">Monmouth CR 524 - Yardville-Allentown Rd (WB) / Old York Rd (EB)</a>, Allentown, New Jersey 08501</td>
+                    <td class="content text-dark"><a href="../524.php">NJ CR 524 - Yardville-Allentown Rd (WB) / Old York Rd (EB)</a>, Allentown, New Jersey 08501</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Route</td>
                 </tr>

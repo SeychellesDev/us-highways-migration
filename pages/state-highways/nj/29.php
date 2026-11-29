@@ -9,7 +9,7 @@
                 <tr>
                     <td class="content text-dark small">0.00 mi</td>
                     <td class="content text-dark small">0.00 km</td>
-                    <td class="content text-dark"><a href="../../interstates/auxiliary/nj-195.php">I-195 - Central Jersey Expy</a>, Hamilton Township, New Jersey 08610 (EB)<br><a href="../../interstates/auxiliary/denjpa-295.php">I-295 - Camden Fwy</a>, Hamilton Township, New Jersey 08610 (SB/NB)</td>
+                    <td class="content text-dark"><a href="../../interstates/auxiliary/nj-195.php">I-195 - Central Jersey Expy</a>, Hamilton Township, New Jersey 08610 (EB)<br><a href="../../interstates/auxiliary/denjpa-295.php">I-295</a>, Hamilton Township, New Jersey 08610 (SB/NB)</td>
                     <td class="content text-dark">NJ-29, Hamilton Township, New Jersey 08610</td>
                     <td class="content text-dark">Start of Route<br>Start Mercer County</td>
                 </tr>
@@ -65,7 +65,7 @@
                 <tr>
                     <td class="content text-dark small">6.15 mi<br><h4 class="small incr">+ 0.02 mi</h4></td>
                     <td class="content text-dark small">9.93 km<br><h4 class="small incr">+ 0.04 km</h4></td>
-                    <td class="content text-dark"><a href="../../secondary-roads/nj/579.php">Mercer CR 579 - Sullivan Way</a>, Trenton, New Jersey 08611</td>
+                    <td class="content text-dark"><a href="../../secondary-roads/nj/579.php">NJ CR 579 - Sullivan Way</a>, Trenton, New Jersey 08611</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -100,7 +100,7 @@
                 <tr>
                     <td class="content text-dark small">9.10 mi<br><h4 class="small incr">+ 0.63 mi</h4></td>
                     <td class="content text-dark small">14.67 km<br><h4 class="small incr">+ 1.02 km</h4></td>
-                    <td class="content text-dark"><a href="../../interstates/auxiliary/denjpa-295.php">I-295 - Camden Fwy</a>, Ewing Township, New Jersey 08628</td>
+                    <td class="content text-dark"><a href="../../interstates/auxiliary/denjpa-295.php">I-295</a>, Ewing Township, New Jersey 08628</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -135,7 +135,7 @@
                 <tr>
                     <td class="content text-dark small">11.93 mi<br><h4 class="small incr">+ 1.45 mi</h4></td>
                     <td class="content text-dark small">19.22 km<br><h4 class="small incr">+ 2.33 km</h4></td>
-                    <td class="content text-dark"><a href="../../.secondary-roads/nj/546.php">Mercer CR 546 - Washington Crossing Pennington Rd</a>, Hopewell Township, New Jersey 08560</td>
+                    <td class="content text-dark"><a href="../../.secondary-roads/nj/546.php">NJ CR 546 - Washington Crossing Pennington Rd</a>, Hopewell Township, New Jersey 08560</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -163,7 +163,7 @@
                 <tr>
                     <td class="content text-dark small">18.75 mi<br><h4 class="small incr">+ 0.19 mi</h4></td>
                     <td class="content text-dark small">30.20 km<br><h4 class="small incr">+ 0.31 km</h4></td>
-                    <td class="content text-dark"><a href="../../secondary-roads/nj/518.php">Hunterdon CR 518 - Brunswick Pk</a>, Lambertville, New Jersey 08530</td>
+                    <td class="content text-dark"><a href="../../secondary-roads/nj/518.php">NJ CR 518 - Brunswick Pk</a>, Lambertville, New Jersey 08530</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -226,7 +226,7 @@
                 <tr>
                     <td class="content text-dark small">22.45 mi<br><h4 class="small incr">+ 0.15 mi</h4></td>
                     <td class="content text-dark small">36.15 km<br><h4 class="small incr">+ 0.24 km</h4></td>
-                    <td class="content text-dark"><a href="../../secondary-roads/nj/523.php">Hunterdon CR 523 - Stockton Seargantsville Rd</a>, Stockton, New Jersey 08559</td>
+                    <td class="content text-dark"><a href="../../secondary-roads/nj/523.php">NJ CR 523 - Stockton Seargantsville Rd</a>, Stockton, New Jersey 08559</td>
                     <td class="content text-dark">Risler St, Stockton, New Jersey 08559</td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -240,7 +240,7 @@
                 <tr>
                     <td class="content text-dark small">23.01 mi<br><h4 class="small incr">+ 0.02 mi</h4></td>
                     <td class="content text-dark small">37.06 km<br><h4 class="small incr">+ 0.03 km</h4></td>
-                    <td class="content text-dark"><a href="../../secondary-roads/nj/519.php">Hunterdon CR 519 - Delaware Raritan Stn</a>, Delaware Township, New Jersey 08559</td>
+                    <td class="content text-dark"><a href="../../secondary-roads/nj/519.php">NJ CR 519 - Delaware Raritan Stn</a>, Delaware Township, New Jersey 08559</td>
                     <td class="content text-dark">Daniel Bray Hwy, Delaware Township, New Jersey 08559</td>
                     <td class="content text-dark"></td>
                 </tr>

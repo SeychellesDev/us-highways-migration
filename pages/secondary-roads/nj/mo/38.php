@@ -16,9 +16,9 @@
                 <tr>
                     <td class="content text-dark small">1.13 mi<br><h4 class="small incr">+ 1.13 mi</h4></td>
                     <td class="content text-dark small">1.82 km<br><h4 class="small incr">+ 1.82 km</h4></td>
-                    <td class="content text-dark"><a href="../547.php">Monmouth CR 547 - Shafto Rd</a>, Tinton Falls, New Jersey 07712</td>
+                    <td class="content text-dark"><a href="../547.php">NJ CR 547 - Shafto Rd</a>, Tinton Falls, New Jersey 07712</td>
                     <td class="content text-dark">Shafto Rd, Tinton Falls, New Jersey 07712</td>
-                    <td class="content text-dark">Start concurrency with Monmouth CR 547</td>
+                    <td class="content text-dark">Start concurrency with NJ CR 547</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">1.17 mi<br><h4 class="small incr">+ 0.04 mi</h4></td>
@@ -37,9 +37,9 @@
                 <tr>
                     <td class="content text-dark small">1.39 mi<br><h4 class="small incr">+ 0.16 mi</h4></td>
                     <td class="content text-dark small">2.23 km<br><h4 class="small incr">+ 0.25 km</h4></td>
-                    <td class="content text-dark">Monmouth CR 38 - Wayside Rd, Tinton Falls, New Jersey 07712</td>
+                    <td class="content text-dark"><a href="../547.php">NJ CR 547 - Shafto Rd</a>, Tinton Falls, New Jersey 07712 (SB)<br>Monmouth CR 38 - Wayside Rd, Tinton Falls, New Jersey 07712 (EB)</td>
                     <td class="content text-dark">Wayside Rd, Tinton Falls, New Jersey 07712</td>
-                    <td class="content text-dark">End concurrency with Monmouth CR 547</td>
+                    <td class="content text-dark">End concurrency with NJ CR 547</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">2.15 mi<br><h4 class="small incr">+ 0.76 mi</h4></td>
@@ -58,7 +58,7 @@
                 <tr>
                     <td class="content text-dark small">3.55 mi<br><h4 class="small incr">+ 1.38 mi</h4></td>
                     <td class="content text-dark small">5.70 km<br><h4 class="small incr">+ 2.23 km</h4></td>
-                    <td class="content text-dark"><a href="../537.php">Monmouth CR 537 - Tinton Ave</a>, Tinton Falls, New Jersey 07712</td>
+                    <td class="content text-dark"><a href="../537.php">NJ CR 537 - Tinton Ave</a>, Tinton Falls, New Jersey 07712</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Route</td>
                 </tr>

@@ -23,7 +23,7 @@
                 <tr>
                     <td class="content text-dark small">0.70 mi<br><h4 class="small incr">+ 0.56 mi</h4></td>
                     <td class="content text-dark small">1.13 km<br><h4 class="small incr">+ 0.90 km</h4></td>
-                    <td class="content text-dark"><a href="../537.php">Monmouth CR 537 - W Main St</a>, Freehold, New Jersey 07728</td>
+                    <td class="content text-dark"><a href="../537.php">NJ CR 537 - W Main St</a>, Freehold, New Jersey 07728</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Route</td>
                 </tr>

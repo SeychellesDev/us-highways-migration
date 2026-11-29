@@ -23,7 +23,7 @@
                 <tr>
                     <td class="content text-dark small">3.94 mi<br><h4 class="small incr">+ 2.53 mi</h4></td>
                     <td class="content text-dark small">6.32 km<br><h4 class="small incr">+ 4.06 km</h4></td>
-                    <td class="content text-dark"><a href="../524.php">Monmouth CR 524 - Elton Adelphia Rd</a>, Freehold Township, New Jersey 07728</td>
+                    <td class="content text-dark"><a href="../524.php">NJ CR 524 - Elton Adelphia Rd</a>, Freehold Township, New Jersey 07728</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>

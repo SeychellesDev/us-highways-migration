@@ -8912,7 +8912,7 @@
                 <tr>
                     <td class="content text-dark small">1479.81 mi<br><h4 class="small incr">+ 0.51 mi</h4></td>
                     <td class="content text-dark small">2381.88 km<br><h4 class="small incr">+ 0.82 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/546.php">Mercer CR 546 - Franklin Corner Rd</a>, Lawrence Township, New Jersey 08648</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/546.php">NJ CR 546 - Franklin Corner Rd</a>, Lawrence Township, New Jersey 08648</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -8940,14 +8940,14 @@
                 <tr>
                     <td class="content text-dark small">1481.93 mi<br><h4 class="small incr">+ 0.09 mi</h4></td>
                     <td class="content text-dark small">2385.29 km<br><h4 class="small incr">+ 0.15 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/533.php">Mercer CR 533 - Quakerbridge Rd</a>, West Windsor Township, New Jersey 08540</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/533.php">NJ CR 533 - Quakerbridge Rd</a>, West Windsor Township, New Jersey 08540</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">1485.11 mi<br><h4 class="small incr">+ 3.18 mi</h4></td>
                     <td class="content text-dark small">2390.40 km<br><h4 class="small incr">+ 5.11 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/526.php">Mercer CR 526 - Washington Rd</a> (concurrent with <a href="../secondary-roads/nj/571.php">Mercer CR 571</a>), West Windsor Township, New Jersey 08540</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/526.php">NJ CR 526 - Washington Rd</a> (concurrent with <a href="../secondary-roads/nj/571.php">NJ CR 571</a>), West Windsor Township, New Jersey 08540</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -8982,7 +8982,7 @@
                 <tr>
                     <td class="content text-dark small">1490.30 mi<br><h4 class="small incr">+ 2.45 mi</h4></td>
                     <td class="content text-dark small">2398.73 km<br><h4 class="small incr">+ 3.94 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/522.php">Middlesex CR 522</a>, South Brunswick Township, New Jersey 08816</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/522.php">NJ CR 522</a>, South Brunswick Township, New Jersey 08816</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -9066,7 +9066,7 @@
                 <tr>
                     <td class="content text-dark small">1501.01 mi<br><h4 class="small incr">+ 0.46 mi</h4></td>
                     <td class="content text-dark small">2415.97 km<br><h4 class="small incr">+ 0.73 km</h4></td>
-                    <td class="content text-dark"><a href="../state-highways/nj/18.php">NJ-18</a> (concurrent with <a href="../secondary-roads/nj/527.php">Middlesex CR 527</a>), New Brunswick, New Jersey 08901</td>
+                    <td class="content text-dark"><a href="../state-highways/nj/18.php">NJ-18</a> (concurrent with <a href="../secondary-roads/nj/527.php">NJ CR 527</a>), New Brunswick, New Jersey 08901</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -9080,21 +9080,21 @@
                 <tr>
                     <td class="content text-dark small">1502.36 mi<br><h4 class="small incr">+ 0.56 mi</h4></td>
                     <td class="content text-dark small">2418.13 km<br><h4 class="small incr">+ 0.89 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/514.php">Middlesex CR 514 - Woodbridge Ave</a>, Edison, New Jersey 08817</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/514.php">NJ CR 514 - Woodbridge Ave</a>, Edison, New Jersey 08817</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">1502.88 mi<br><h4 class="small incr">+ 0.52 mi</h4></td>
                     <td class="content text-dark small">2418.97 km<br><h4 class="small incr">+ 0.84 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/529.php">Middlesex CR 529 - Woodbridge Ave</a>, Edison, New Jersey 08817</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/529.php">NJ CR 529 - Woodbridge Ave</a>, Edison, New Jersey 08817</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">1505.47 mi<br><h4 class="small incr">+ 2.59 mi</h4></td>
                     <td class="content text-dark small">2423.14 km<br><h4 class="small incr">+ 4.17 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/531.php">Middlesex CR 531 - Main St</a>, Edison, New Jersey 08817</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/531.php">NJ CR 531 - Main St</a>, Edison, New Jersey 08817</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -9108,7 +9108,7 @@
                 <tr>
                     <td class="content text-dark small">1506.55 mi<br><h4 class="small incr">+ 0.77 mi</h4></td>
                     <td class="content text-dark small">2424.87 km<br><h4 class="small incr">+ 1.24 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/501.php">Middlesex CR 501 - Amboy Ave</a>, Edison, New Jersey 08817</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/501.php">NJ CR 501 - Amboy Ave</a>, Edison, New Jersey 08817</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -9185,7 +9185,7 @@
                 <tr>
                     <td class="content text-dark small">1512.59 mi<br><h4 class="small incr">+ 0.13 mi</h4></td>
                     <td class="content text-dark small">2434.60 km<br><h4 class="small incr">+ 0.20 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/514.php">Union CR 514 - Lawrence St</a>, Rahway, New Jersey 07065</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/514.php">NJ CR 514 - Lawrence St</a>, Rahway, New Jersey 07065</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -9632,7 +9632,7 @@
                 <tr>
                     <td class="content text-dark small">1539.24 mi<br><h4 class="small incr">+ 0.23 mi</h4></td>
                     <td class="content text-dark small">2477.49 km<br><h4 class="small incr">+ 0.37 km</h4></td>
-                    <td class="content text-dark"><a href="../secondary-roads/nj/505.php">Bergen CR 505 - Hudson Terr</a>, Fort Lee, New Jersey 07024</td>
+                    <td class="content text-dark"><a href="../secondary-roads/nj/505.php">NJ CR 505 - Hudson Terr</a>, Fort Lee, New Jersey 07024</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>

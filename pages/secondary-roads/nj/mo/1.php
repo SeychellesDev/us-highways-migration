@@ -9,7 +9,7 @@
                 <tr>
                     <td class="content text-dark small">0.00 mi</td>
                     <td class="content text-dark small">0.00 km</td>
-                    <td class="content text-dark"><a href="../571.php">Monmouth CR 571 - N Rochdale Ave (SB) / Perrineville Rd (NB)</a>, Millstone Township, New Jersey 08535</td>
+                    <td class="content text-dark"><a href="../571.php">NJ CR 571 - N Rochdale Ave (SB) / Perrineville Rd (NB)</a>, Millstone Township, New Jersey 08535</td>
                     <td class="content text-dark">Perrineville Rd, Millstone Township, New Jersey 08535</td>
                     <td class="content text-dark">Start of Route</td>
                 </tr>
@@ -29,7 +29,7 @@
                 </tr>
                     <td class="content text-dark small">6.55 mi<br><h4 class="small incr">+ 3.56 mi</h4></td>
                     <td class="content text-dark small">10.53 km<br><h4 class="small incr">+ 5.72 km</h4></td>
-                    <td class="content text-dark"><a href="../527.php">Monmouth CR 527 - Smithburg Rd (SB) / Sweetmans Ln (EB)</a>, Manalapan Township, New Jersey 07726 (SB/EB)<br><a href="../527.php#njcr527altmo">Monmouth CR 527A - Smithburg Rd</a>, Manalapan Township, New Jersey 07726 (NB)</td>
+                    <td class="content text-dark"><a href="../527.php">NJ CR 527 - Smithburg Rd (SB) / Sweetmans Ln (EB)</a>, Manalapan Township, New Jersey 07726 (SB/EB)<br><a href="../527.php#njcr527altmo">NJ CR 527A - Smithburg Rd</a>, Manalapan Township, New Jersey 07726 (NB)</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Route</td>
                 </tr>

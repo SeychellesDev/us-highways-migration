@@ -44,7 +44,7 @@
                 <tr>
                     <td class="content text-dark small">1.00 mi<br><h4 class="small incr">+ 0.13 mi</h4></td>
                     <td class="content text-dark small">1.61 km<br><h4 class="small incr">+ 0.21 km</h4></td>
-                    <td class="content text-dark"><a href="../../secondary-roads/nj/514.php">Union CR 514 - Lidgerwood Ave</a>, Elizabeth, New Jersey 07202</td>
+                    <td class="content text-dark"><a href="../../secondary-roads/nj/514.php">NJ CR 514 - Lidgerwood Ave</a>, Elizabeth, New Jersey 07202</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>

@@ -9,14 +9,14 @@
                 <tr>
                     <td class="content text-dark small">0.00 mi</td>
                     <td class="content text-dark small">0.00 km</td>
-                    <td class="content text-dark"><a href="../527.php">Monmouth CR 527 - Millhurst Rd</a>, Manalapan Township, New Jersey 07726</td>
+                    <td class="content text-dark"><a href="../527.php">NJ CR 527 - Millhurst Rd</a>, Manalapan Township, New Jersey 07726</td>
                     <td class="content text-dark">Main St, Manalapan Township, New Jersey 07726</td>
                     <td class="content text-dark">Start of Route</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">0.80 mi<br><h4 class="small incr">+ 0.80 mi</h4></td>
                     <td class="content text-dark small">1.28 km<br><h4 class="small incr">+ 1.28 km</h4></td>
-                    <td class="content text-dark"><a href="../522.php">Monmouth CR 522 - Freehold Rd</a>, Manalapan Township, New Jersey 07726</td>
+                    <td class="content text-dark"><a href="../522.php">NJ CR 522 - Freehold Rd</a>, Manalapan Township, New Jersey 07726</td>
                     <td class="content text-dark">Tennent Rd, Manalapan Township, New Jersey 07726</td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -37,7 +37,7 @@
                 <tr>
                     <td class="content text-dark small">6.00 mi<br><h4 class="small incr">+ 1.75 mi</h4></td>
                     <td class="content text-dark small">9.64 km<br><h4 class="small incr">+ 2.82 km</h4></td>
-                    <td class="content text-dark"><a href="../520.php">Monmouth CR 520 - Newman Springs Rd</a>, Marlboro Township, New Jersey 07746</td>
+                    <td class="content text-dark"><a href="../520.php">NJ CR 520 - Newman Springs Rd</a>, Marlboro Township, New Jersey 07746</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -114,7 +114,7 @@
                 <tr>
                     <td class="content text-dark small">12.43 mi<br><h4 class="small incr">+ 0.06 mi</h4></td>
                     <td class="content text-dark small">19.97 km<br><h4 class="small incr">+ 0.10 km</h4></td>
-                    <td class="content text-dark"><a href="../516.php">Monmouth CR 516 - Broadway (NB) / Maple Pl (WB)</a>, Keyport, New Jersey 07735</td>
+                    <td class="content text-dark"><a href="../516.php">NJ CR 516 - Broadway (NB) / Maple Pl (WB)</a>, Keyport, New Jersey 07735</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Route</td>
                 </tr>

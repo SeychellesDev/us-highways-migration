@@ -72,7 +72,7 @@
                 <tr>
                     <td class="content text-dark small">8.38 mi<br><h4 class="small incr">+ 0.45 mi</h4></td>
                     <td class="content text-dark small">13.48 km<br><h4 class="small incr">+ 0.72 km</h4></td>
-                    <td class="content text-dark"><a href="../../secondary-roads/nj/547.php">Monmouth CR 547 - Shafto Rd</a>, Eatontown, New Jersey 07724</td>
+                    <td class="content text-dark"><a href="../../secondary-roads/nj/547.php">NJ CR 547 - Shafto Rd</a>, Eatontown, New Jersey 07724</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Exit 13A</td>
                 </tr>
@@ -121,7 +121,7 @@
                 <tr>
                     <td class="content text-dark small">17.22 mi<br><h4 class="small incr">+ 3.30 mi</h4></td>
                     <td class="content text-dark small">27.70 km<br><h4 class="small incr">+ 5.32 km</h4></td>
-                    <td class="content text-dark"><a href="../../secondary-roads/nj/537.php">Monmouth CR 537 - Colts Neck Rd</a>, Colts Neck, New Jersey 07722</td>
+                    <td class="content text-dark"><a href="../../secondary-roads/nj/537.php">NJ CR 537 - Colts Neck Rd</a>, Colts Neck, New Jersey 07722</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Exit 22A/22B</td>
                 </tr>
@@ -156,7 +156,7 @@
                 <tr>
                     <td class="content text-dark small">23.32 mi<br><h4 class="small incr">+ 3.20 mi</h4></td>
                     <td class="content text-dark small">37.51 km<br><h4 class="small incr">+ 5.15 km</h4></td>
-                    <td class="content text-dark"><a href="../../secondary-roads/nj/520.php">Monmouth CR 520 - Newman Springs Rd</a>, Marlboro Township, New Jersey 07746</td>
+                    <td class="content text-dark"><a href="../../secondary-roads/nj/520.php">NJ CR 520 - Newman Springs Rd</a>, Marlboro Township, New Jersey 07746</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -191,7 +191,7 @@
                 <tr>
                     <td class="content text-dark small">29.34 mi<br><h4 class="small incr">+ 2.41 mi</h4></td>
                     <td class="content text-dark small">47.21 km<br><h4 class="small incr">+ 3.89 km</h4></td>
-                    <td class="content text-dark"><a href="../../secondary-roads/nj/527.php">Middlesex CR 527 - Old Bridge-Englishtown Rd (SB)</a>, Old Bridge, New Jersey 08857<br><a href="../../secondary-roads/nj/516.php">Middlesex CR 516 - Old Bridge Matawan Rd (NB)</a> (concurrent with <a href="../../secondary-roads/nj/527.php">Middlesex CR 527</a>), Old Bridge, New Jersey 08857</td>
+                    <td class="content text-dark"><a href="../../secondary-roads/nj/527.php">NJ CR 527 - Old Bridge-Englishtown Rd (SB)</a>, Old Bridge, New Jersey 08857<br><a href="../../secondary-roads/nj/516.php">NJ CR 516 - Old Bridge Matawan Rd (NB)</a> (concurrent with <a href="../../secondary-roads/nj/527.php">NJ CR 527</a>), Old Bridge, New Jersey 08857</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -219,7 +219,7 @@
                 <tr>
                     <td class="content text-dark small">31.98 mi<br><h4 class="small incr">+ 1.49 mi</h4></td>
                     <td class="content text-dark small">51.48 km<br><h4 class="small incr">+ 2.40 km</h4></td>
-                    <td class="content text-dark"><a href="../../secondary-roads/nj/mi/613.php">Middlesex CR 613 - Summerhill Rd (SB)</a>, East Brunswick, New Jersey 08816<br><a href="../../secondary-roads/nj/535.php">Middlesex CR 535 - Cranbury South River Rd (SB) / Cranbury Rd (NB)</a>, East Brunswick, New Jersey 08816</td>
+                    <td class="content text-dark"><a href="../../secondary-roads/nj/mi/613.php">Middlesex CR 613 - Summerhill Rd (SB)</a>, East Brunswick, New Jersey 08816<br><a href="../../secondary-roads/nj/535.php">NJ CR 535 - Cranbury South River Rd (SB) / Cranbury Rd (NB)</a>, East Brunswick, New Jersey 08816</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -233,9 +233,9 @@
                 <tr>
                     <td class="content text-dark small">33.81 mi<br><h4 class="small incr">+ 1.64 mi</h4></td>
                     <td class="content text-dark small">54.43 km<br><h4 class="small incr">+ 2.64 km</h4></td>
-                    <td class="content text-dark"><a href="../../secondary-roads/nj/527.php">Middlesex CR 527 - Old Bridge Tpke</a>, East Brunswick, New Jersey 08816</td>
+                    <td class="content text-dark"><a href="../../secondary-roads/nj/527.php">NJ CR 527 - Old Bridge Tpke</a>, East Brunswick, New Jersey 08816</td>
                     <td class="content text-dark"></td>
-                    <td class="content text-dark">Start concurrency with Middlesex CR 527</td>
+                    <td class="content text-dark">Start concurrency with NJ CR 527</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">34.49 mi<br><h4 class="small incr">+ 0.68 mi</h4></td>
@@ -261,9 +261,9 @@
                 <tr>
                     <td class="content text-dark small">35.94 mi<br><h4 class="small incr">+ 0.82 mi</h4></td>
                     <td class="content text-dark small">57.86 km<br><h4 class="small incr">+ 1.32 km</h4></td>
-                    <td class="content text-dark"><a href="172.php">NJ-172 - George St</a> (concurrent with <a href="../../secondary-roads/nj/527.php">Middlesex CR 527</a>), New Brunswick, New Jersey 08901</td>
+                    <td class="content text-dark"><a href="172.php">NJ-172 - George St</a> (concurrent with <a href="../../secondary-roads/nj/527.php">NJ CR 527</a>), New Brunswick, New Jersey 08901</td>
                     <td class="content text-dark">Memorial Pkwy, New Brunswick, New Jersey 08901</td>
-                    <td class="content text-dark">End concurrency with Middlesex CR 527</td>
+                    <td class="content text-dark">End concurrency with NJ CR 527</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">36.80 mi<br><h4 class="small incr">+ 0.86 mi</h4></td>

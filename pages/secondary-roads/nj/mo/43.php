@@ -9,7 +9,7 @@
                 <tr>
                     <td class="content text-dark small">0.00 mi</td>
                     <td class="content text-dark small">0.00 km</td>
-                    <td class="content text-dark"><a href="../526.php">Monmouth CR 526 - Trenton Lakewood Rd</a>, Allentown, New Jersey 08501</td>
+                    <td class="content text-dark"><a href="../526.php">NJ CR 526 - Trenton Lakewood Rd</a>, Allentown, New Jersey 08501</td>
                     <td class="content text-dark">Imlaystown Hightstown Rd, Allentown, New Jersey 08501</td>
                     <td class="content text-dark">Start of Route</td>
                 </tr>
@@ -30,7 +30,7 @@
                 <tr>
                     <td class="content text-dark small">1.01 mi<br><h4 class="small incr">+ 0.28 mi</h4></td>
                     <td class="content text-dark small">1.63 km<br><h4 class="small incr">+ 0.45 km</h4></td>
-                    <td class="content text-dark"><a href="../524.php">Monmouth CR 524 - New Canton - Stone Tavern Rd</a>, Allentown, New Jersey 08501</td>
+                    <td class="content text-dark"><a href="../524.php">NJ CR 524 - New Canton - Stone Tavern Rd</a>, Allentown, New Jersey 08501</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Route</td>
                 </tr>

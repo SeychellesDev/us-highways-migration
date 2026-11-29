@@ -1,8 +1,8 @@
-+<?php include "../../../static/top.php"; ?>
+<?php include "../../../static/top.php"; ?>
         
             <h6 class="dir"><a href="../../index-redirect.php">Home</a> > <a href="list.php">State Highways in Alabama</a> > Alabama Route 141</h6>
             <h1 class="header" id="alsr141">Alabama Route 141</h1>
-            <h2 class="content text-dark">Alabama Route 141 (AL-141) is a state highway in Alabama that connects AL-189 to US-331. It is xx.xx mi, or xx.xx km, long.</h2>
+            <h2 class="content text-dark">Alabama Route 141 (AL-141) is a state highway in Alabama that connects AL-189 to US-331. It is 14.41 mi, or 23.15 km, long.</h2>
             <h4 class="content text-dark">Note: Mile and Kilometer measurements may not be exact.</h4>
             
             <?php include "../../../static/table_prim.php"; ?>

@@ -16,7 +16,7 @@
                 <tr>
                     <td class="content text-dark small">0.32 mi<br><h4 class="small incr">+ 0.32 mi</h4></td>
                     <td class="content text-dark small">0.51 km<br><h4 class="small incr">+ 0.51 km</h4></td>
-                    <td class="content text-dark"><a href="../../secondary-roads/nj/514.php">Middlesex CR 514 - Woodbridge Ave</a>, Edison, New Jersey 08817</td>
+                    <td class="content text-dark"><a href="../../secondary-roads/nj/514.php">NJ CR 514 - Woodbridge Ave</a>, Edison, New Jersey 08817</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -72,7 +72,7 @@
                 <tr>
                     <td class="content text-dark small">2.63 mi<br><h4 class="small incr">+ 0.42 mi</h4></td>
                     <td class="content text-dark small">4.26 km<br><h4 class="small incr">+ 0.68 km</h4></td>
-                    <td class="content text-dark"><a href="184.php">NJ-184 - Pfeiffer Blvd (EB)</a> (concurrent with <a href="../../secondary-roads/nj/501.php">Middlesex CR 501</a>), Perth Amboy, New Jersey 08861</td>
+                    <td class="content text-dark"><a href="184.php">NJ-184 - Pfeiffer Blvd (EB)</a> (concurrent with <a href="../../secondary-roads/nj/501.php">NJ CR 501</a>), Perth Amboy, New Jersey 08861</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -86,9 +86,9 @@
                 <tr>
                     <td class="content text-dark small">2.83 mi<br><h4 class="small incr">+ 0.03 mi</h4></td>
                     <td class="content text-dark small">4.58 km<br><h4 class="small incr">+ 0.05 km</h4></td>
-                    <td class="content text-dark"><a href="184.php">NJ-184 - Pfeiffer Blvd (EB)</a> (concurrent with <a href="../../secondary-roads/nj/501.php">Middlesex CR 501</a>), Perth Amboy, New Jersey 08861</td>
+                    <td class="content text-dark"><a href="184.php">NJ-184 - Pfeiffer Blvd (EB)</a> (concurrent with <a href="../../secondary-roads/nj/501.php">NJ CR 501</a>), Perth Amboy, New Jersey 08861</td>
                     <td class="content text-dark"></td>
-                    <td class="content text-dark">Start concurrency with Middlesex CR 501</td>
+                    <td class="content text-dark">Start concurrency with NJ CR 501</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">3.07 mi<br><h4 class="small incr">+ 0.24 mi</h4></td>
@@ -116,14 +116,14 @@
                     <td class="content text-dark small">7.42 km<br><h4 class="small incr">+ 1.52 km</h4></td>
                     <td class="content text-dark"><a href="../ny/440.php">NY-440 - Outerbridge Xing</a>, New York, New York, 10314</td>
                     <td class="content text-dark"></td>
-                    <td class="content text-dark">End NJ-440 in New Jersey<br>End Middlesex County<br>End concurrency with Middlesex CR 501<br>Gap in Route (See <a href="../ny/440.php">NY-440</a>)</td>
+                    <td class="content text-dark">End NJ-440 in New Jersey<br>End Middlesex County<br>End concurrency with NJ CR 501<br>Gap in Route (See <a href="../ny/440.php">NY-440</a>)</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">16.37 mi<br><h4 class="small incr">+ 11.77 mi</h4></td>
                     <td class="content text-dark small">26.98 km<br><h4 class="small incr">+ 19.56 km</h4></td>
                     <td class="content text-dark"><a href="../ny/440.php">NY-440 - Willowbrook Expy</a>, New York, New York, 10314</td>
                     <td class="content text-dark">NJ-440, Bayonne, New Jersey 07002</td>
-                    <td class="content text-dark">Start NJ-440 in New Jersey<br>Start Hudson County<br>Start concurrency with Hudson CR 501</td>
+                    <td class="content text-dark">Start NJ-440 in New Jersey<br>Start Hudson County<br>Start concurrency with NJ CR 501</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">16.72 mi<br><h4 class="small incr">+ 0.35 mi</h4></td>
@@ -156,9 +156,9 @@
                 <tr>
                     <td class="content text-dark small">17.01 mi<br><h4 class="small incr">+ 0.11 mi</h4></td>
                     <td class="content text-dark small">28.10 km<br><h4 class="small incr">+ 0.17 km</h4></td>
-                    <td class="content text-dark"><a href="../../secondary-roads/nj/501.php">Hudson CR 501 - John F. Kennedy Blvd</a>, Bayonne, New Jersey, 07002</td>
+                    <td class="content text-dark"><a href="../../secondary-roads/nj/501.php">NJ CR 501 - John F. Kennedy Blvd</a>, Bayonne, New Jersey, 07002</td>
                     <td class="content text-dark"></td>
-                    <td class="content text-dark">End concurrency with Hudson CR 501</td>
+                    <td class="content text-dark">End concurrency with NJ CR 501</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">20.33 mi<br><h4 class="small incr">+ 3.32 mi</h4></td>

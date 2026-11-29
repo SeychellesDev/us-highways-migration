@@ -45,13 +45,13 @@
                     <td class="content text-dark small">2.08 mi<br><h4 class="small incr">+ 0.05 mi</h4></td>
                     <td class="content text-dark small">3.18 km<br><h4 class="small incr">+ 0.08 km</h4></td>
                     <td class="content text-dark">Monmouth CR 17 - W Sylvania Ave, Neptune Township, New Jersey 07753</td>
-                    <td class="content text-dark">W Sylvania Ave, Neptune, New Jersey 07753</td>
+                    <td class="content text-dark">W Sylvania Ave, Neptune City, New Jersey 07753</td>
                     <td class="content text-dark">End concurrency with NJ-33</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">3.56 mi<br><h4 class="small incr">+ 1.48 mi</h4></td>
                     <td class="content text-dark small">5.56 km<br><h4 class="small incr">+ 2.38 km</h4></td>
-                    <td class="content text-dark"><a href="../../../state-highways/nj/35.php">NJ-35</a>, Neptune, New Jersey 07753</td>
+                    <td class="content text-dark"><a href="../../../state-highways/nj/35.php">NJ-35</a>, Neptune City, New Jersey 07753</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Route</td>
                 </tr>

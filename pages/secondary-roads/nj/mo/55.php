@@ -16,7 +16,7 @@
                 <tr>
                     <td class="content text-dark small">0.29 mi<br><h4 class="small incr">+ 0.29 mi</h4></td>
                     <td class="content text-dark small">0.46 km<br><h4 class="small incr">+ 0.46 km</h4></td>
-                    <td class="content text-dark"><a href="../524.php">Monmouth CR 524 - Adelphia-Farmingdale Rd</a>, Freehold Township, New Jersey 07728</td>
+                    <td class="content text-dark"><a href="../524.php">NJ CR 524 - Adelphia-Farmingdale Rd</a>, Freehold Township, New Jersey 07728</td>
                     <td class="content text-dark">Halls Mill Rd, Freehold Township, New Jersey 07728</td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -51,7 +51,7 @@
                 <tr>
                     <td class="content text-dark small">4.02 mi<br><h4 class="small incr">+ 1.46 mi</h4></td>
                     <td class="content text-dark small">6.42 km<br><h4 class="small incr">+ 2.35 km</h4></td>
-                    <td class="content text-dark"><a href="../537.php">Monmouth CR 537 - Colts Neck Rd</a>, Freehold Township, New Jersey 07728</td>
+                    <td class="content text-dark"><a href="../537.php">NJ CR 537 - Colts Neck Rd</a>, Freehold Township, New Jersey 07728</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>

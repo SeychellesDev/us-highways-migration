@@ -115,7 +115,7 @@
 
 ### Interstates (4ct)
 <!-- * I-40 02/16/26 - [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/interstates/95.php] -->
-* [I-42 (AR)](pages/interstates/auxiliary/ar-42.php) 11/18/26 - 11/18/26 [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/interstates/auxiliary/ar-42.php]
+* [I-42 (AR)](pages/interstates/ar-42.php) 11/18/26 - 11/18/26 [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/interstates/ar-42.php]
 <!-- * I-95 06/16/25 - [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/interstates/95.php] -->
 * [I-195 (NJ)](pages/interstates/auxiliary/nj-195.php) 06/14/25 - 02/16/25 [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/interstates/auxiliary/nj-195.php]
 * [I-464 (VA)](pages/interstates/auxiliary/va-464.php) 11/17/26 - 11/17/26 [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/interstates/auxiliary/va-464.php]

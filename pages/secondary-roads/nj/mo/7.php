@@ -37,7 +37,7 @@
             <?php include "../../../../static/endtable.php"; ?>
             <hr>
             <h1 class="header" id="njcr7spurmo">Monmouth County Route 7 Spur</h1>
-            <h2 class="content text-dark">New Jersey Monmouth County Route 6 (Monmouth CR 6) splits into two roads near the Keyport-Keansburg border. It is 0.72 mi, or 1.15 km, long and connects Monmouth CR 7 to NJ-36.</h2>
+            <h2 class="content text-dark">New Jersey Monmouth County Route 7 (Monmouth CR 7) splits into two roads near the Keyport-Keansburg border. It is 0.72 mi, or 1.15 km, long and connects Monmouth CR 7 to NJ-36.</h2>
             <h4 class="content text-dark">Note: Mile and Kilometer measurements may not be exact.</h4>
             
             <?php include "../../../../static/table.php"; ?>

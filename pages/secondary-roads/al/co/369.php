@@ -15,7 +15,7 @@
                 </tr>
                 <tr>
                     <td class="content text-dark small">0.20 mi<br><h4 class="small incr">+ 0.20 mi</h4></td>
-                    <td class="content text-dark small">0.34 km<br><h4 class="small incr">+ 0.32 km</h4></td>
+                    <td class="content text-dark small">0.32 km<br><h4 class="small incr">+ 0.32 km</h4></td>
                     <td class="content text-dark"><a href="../../../state-highways/al/141.php">AL-141</a>, Elba, Alabama 36323</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Route</td>

@@ -2,7 +2,7 @@
         
             <h6 class="dir"><a href="../../../index-redirect.php">Home</a> > <a href="../list.php">County Roads in New Jersey</a> > <a href="list.php">County Roads in Monmouth County, New Jersey</a> > Monmouth CR 4</h6>
             <h1 class="header" id="njcr4mo">Monmouth County Route 4</h1>
-            <h2 class="content text-dark">New Jersey Monmouth County Route 4 (Monmouth CR 4) is a county road that connects Keyport to the border of Colts Neck and Marlboro Township. It is 10.78 mi, or 17.38 km, long.</h2>
+            <h2 class="content text-dark">New Jersey Monmouth County Route 4 (Monmouth CR 4) is a county road that connects Keyport to the border of Colts Neck and Marlboro Township. It is 10.93 mi, or 17.62 km, long.</h2>
             <h4 class="content text-dark">Note: Mile and Kilometer measurements may not be exact.</h4>
             
             <?php include "../../../../static/table_prim.php"; ?>
@@ -84,36 +84,36 @@
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">9.71 mi<br><h4 class="small incr">+ 0.15 mi</h4></td>
-                    <td class="content text-dark small">15.64 km<br><h4 class="small incr">+ 0.24 km</h4></td>
+                    <td class="content text-dark small">9.86 mi<br><h4 class="small incr">+ 0.15 mi</h4></td>
+                    <td class="content text-dark small">15.88 km<br><h4 class="small incr">+ 0.24 km</h4></td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Main St, Keyport, New Jersey 07735</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">9.86 mi<br><h4 class="small incr">+ 0.15 mi</h4></td>
-                    <td class="content text-dark small">15.89 km<br><h4 class="small incr">+ 0.25 km</h4></td>
+                    <td class="content text-dark small">10.01 mi<br><h4 class="small incr">+ 0.15 mi</h4></td>
+                    <td class="content text-dark small">16.13 km<br><h4 class="small incr">+ 0.25 km</h4></td>
                     <td class="content text-dark">Monmouth CR 4 - Broad St, Keyport, New Jersey 07735</td>
                     <td class="content text-dark">Broad St, Keyport, New Jersey 07735</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">9.93 mi<br><h4 class="small incr">+ 0.07 mi</h4></td>
-                    <td class="content text-dark small">16.01 km<br><h4 class="small incr">+ 0.12 km</h4></td>
+                    <td class="content text-dark small">10.08 mi<br><h4 class="small incr">+ 0.07 mi</h4></td>
+                    <td class="content text-dark small">16.25 km<br><h4 class="small incr">+ 0.12 km</h4></td>
                     <td class="content text-dark"><a href="../../../state-highways/nj/36.php">NJ-36</a>, Keyport, New Jersey 07730</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">10.71 mi<br><h4 class="small incr">+ 0.78 mi</h4></td>
-                    <td class="content text-dark small">17.27 km<br><h4 class="small incr">+ 1.26 km</h4></td>
+                    <td class="content text-dark small">10.86 mi<br><h4 class="small incr">+ 0.78 mi</h4></td>
+                    <td class="content text-dark small">17.51 km<br><h4 class="small incr">+ 1.26 km</h4></td>
                     <td class="content text-dark"><a href="6.php">Monmouth CR 6 - W Front St</a>, Keyport, New Jersey 07730</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Start concurrency with Monmouth CR 6</td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">10.78 mi<br><h4 class="small incr">+ 0.07 mi</h4></td>
-                    <td class="content text-dark small">17.38 km<br><h4 class="small incr">+ 0.11 km</h4></td>
+                    <td class="content text-dark small">10.93 mi<br><h4 class="small incr">+ 0.07 mi</h4></td>
+                    <td class="content text-dark small">17.62 km<br><h4 class="small incr">+ 0.11 km</h4></td>
                     <td class="content text-dark"><a href="6.php">Monmouth CR 6 - First St</a>, Keyport, New Jersey 07730</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Route<br>End concurrency with Monmouth CR 6</td>

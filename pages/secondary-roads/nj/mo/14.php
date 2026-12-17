@@ -22,14 +22,14 @@
                 </tr>
                 <tr>
                     <td class="content text-dark small">1.72 mi<br><h4 class="small incr">+ 0.93 mi</h4></td>
-                    <td class="content text-dark small">1.77 km<br><h4 class="small incr">+ 1.49 km</h4></td>
+                    <td class="content text-dark small">2.77 km<br><h4 class="small incr">+ 1.49 km</h4></td>
                     <td class="content text-dark"><a href="../../../state-highways/nj/35.php">NJ-35</a>, Ocean Township, New Jersey 07712</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">3.19 mi<br><h4 class="small incr">+ 1.47 mi</h4></td>
-                    <td class="content text-dark small">4.13 km<br><h4 class="small incr">+ 2.36 km</h4></td>
+                    <td class="content text-dark small">5.13 km<br><h4 class="small incr">+ 2.36 km</h4></td>
                     <td class="content text-dark"><a href="15.php">Monmouth CR 15 - Monmouth Rd</a>, Ocean Township, New Jersey 07712</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Route</td>

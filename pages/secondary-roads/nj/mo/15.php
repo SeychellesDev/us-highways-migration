@@ -2,7 +2,7 @@
         
             <h6 class="dir"><a href="../../../index-redirect.php">Home</a> > <a href="../list.php">County Roads in New Jersey</a> > <a href="list.php">County Roads in Monmouth County, New Jersey</a> > Monmouth CR 15</h6>
             <h1 class="header" id="njcr15mo">Monmouth County Route 15</h1>
-            <h2 class="content text-dark">New Jersey Monmouth County Route 15 (Monmouth CR 15) is a county road in northeast Ocean Township. It is 5.22 mi, or 8.42 km, long.</h2>
+            <h2 class="content text-dark">New Jersey Monmouth County Route 15 (Monmouth CR 15) is a county road in northeast Ocean Township. It is 5.22 mi, or 8.40 km, long.</h2>
             <h4 class="content text-dark">Note: Mile and Kilometer measurements may not be exact.</h4>
             
             <?php include "../../../../static/table_prim.php"; ?>
@@ -50,21 +50,21 @@
                 </tr>
                 <tr>
                     <td class="content text-dark small">4.14 mi<br><h4 class="small incr">+ 0.64 mi</h4></td>
-                    <td class="content text-dark small">6.68 km<br><h4 class="small incr">+ 1.04 km</h4></td>
+                    <td class="content text-dark small">6.66 km<br><h4 class="small incr">+ 1.04 km</h4></td>
                     <td class="content text-dark"><a href="../../../state-highways/nj/71.php">NJ-71 - Monmouth Rd (WB) / Cedar Ave (EB)</a>, West Long Branch, New Jersey 07764</td>
                     <td class="content text-dark">Locust Ave, West Long Branch, New Jersey 07764</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">4.31 mi<br><h4 class="small incr">+ 0.17 mi</h4></td>
-                    <td class="content text-dark small">6.95 km<br><h4 class="small incr">+ 0.27 km</h4></td>
+                    <td class="content text-dark small">6.93 km<br><h4 class="small incr">+ 0.27 km</h4></td>
                     <td class="content text-dark"><a href="32.php">Monmouth CR 32 - Wall St</a>, West Long Branch, New Jersey 07764</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">5.22 mi<br><h4 class="small incr">+ 0.91 mi</h4></td>
-                    <td class="content text-dark small">8.42 km<br><h4 class="small incr">+ 1.47 km</h4></td>
+                    <td class="content text-dark small">8.40 km<br><h4 class="small incr">+ 1.47 km</h4></td>
                     <td class="content text-dark"><a href="../547.php">NJ CR 547 - Broadway</a>, West Long Branch, New Jersey 07764</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Route</td>

@@ -2,7 +2,7 @@
         
             <h6 class="dir"><a href="../../../index-redirect.php">Home</a> > <a href="../list.php">County Roads in New Jersey</a> > <a href="list.php">County Roads in Monmouth County, New Jersey</a> > Monmouth CR 2</h6>
             <h1 class="header" id="njcr2mo">Monmouth County Route 2</h1>
-            <h2 class="content text-dark">New Jersey Monmouth County Route 2 (Monmouth CR 2) is a county road that connects NJ-33 to the New Jersey shore. It is 2.06 mi, or 3.38 km, long.</h2>
+            <h2 class="content text-dark">New Jersey Monmouth County Route 2 (Monmouth CR 2) is a county road that connects NJ-33 to the New Jersey shore. It is 2.06 mi, or 3.32 km, long.</h2>
             <h4 class="content text-dark">Note: Mile and Kilometer measurements may not be exact.</h4>
             
             <?php include "../../../../static/table_prim.php"; ?>
@@ -57,7 +57,7 @@
                 </tr>
                 <tr>
                     <td class="content text-dark small">2.06 mi<br><h4 class="small incr">+ 0.57 mi</h4></td>
-                    <td class="content text-dark small">3.38 km<br><h4 class="small incr">+ 0.92 km</h4></td>
+                    <td class="content text-dark small">3.32 km<br><h4 class="small incr">+ 0.92 km</h4></td>
                     <td class="content text-dark"><a href="../../../state-highways/nj/71.php">NJ-71 - Main St</a>, Bradley Beach, New Jersey 07720</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Route</td>

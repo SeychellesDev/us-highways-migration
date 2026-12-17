@@ -2,7 +2,7 @@
         
             <h6 class="dir"><a href="../../../index-redirect.php">Home</a> > <a href="../list.php">County Roads in New Jersey</a> > <a href="list.php">County Roads in Monmouth County, New Jersey</a> > Monmouth CR 1</h6>
             <h1 class="header" id="njcr8mo">Monmouth County Route 8</h1>
-            <h2 class="content text-dark">New Jersey Monmouth County Route 8 (Monmouth CR 8) is a county road that connects NJ-35 in Middletown Township to Ideal Beach in Keansburg. It is 3.55 mi, or 5.73 km, long.</h2>
+            <h2 class="content text-dark">New Jersey Monmouth County Route 8 (Monmouth CR 8) is a county road that connects NJ-35 in Middletown Township to Ideal Beach in Keansburg. It is 4.39 mi, or 7.08 km, long.</h2>
             <h4 class="content text-dark">Note: Mile and Kilometer measurements may not be exact.</h4>
             
             <?php include "../../../../static/table_prim.php"; ?>
@@ -35,50 +35,50 @@
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">1.80 mi<br><h4 class="small incr">+ 0.84 mi</h4></td>
-                    <td class="content text-dark small">2.91 km<br><h4 class="small incr">+ 1.35 km</h4></td>
+                    <td class="content text-dark small">2.64 mi<br><h4 class="small incr">+ 0.84 mi</h4></td>
+                    <td class="content text-dark small">4.26 km<br><h4 class="small incr">+ 1.35 km</h4></td>
                     <td class="content text-dark">Monmouth CR 8 - Orchard Ave, Highlands, New Jersey 07732</td>
                     <td class="content text-dark">Orchard Ave, Highlands, New Jersey 07732</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">1.88 mi<br><h4 class="small incr">+ 0.08 mi</h4></td>
-                    <td class="content text-dark small">3.03 km<br><h4 class="small incr">+ 0.12 km</h4></td>
+                    <td class="content text-dark small">2.72 mi<br><h4 class="small incr">+ 0.08 mi</h4></td>
+                    <td class="content text-dark small">4.38 km<br><h4 class="small incr">+ 0.12 km</h4></td>
                     <td class="content text-dark"><a href="#njcr8bmo">Monmouth CR 8B - Navesink Ave</a>, Highlands, New Jersey 07732 (SB)<br><a href="../../../state-highways/nj/36.php">NJ-36 - Memorial Pkwy</a>, Highlands, New Jersey 07732 (WB)<br><a href="../../../state-highways/nj/36.php">NJ-36 - Navesink Ave</a> (concurrent with Monmouth CR 8), Highlands, New Jersey 07732 (EB)</td>
                     <td class="content text-dark">Navesink Ave, Highlands, New Jersey 07732</td>
                     <td class="content text-dark">Start concurrency with NJ-36</td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">2.15 mi<br><h4 class="small incr">+ 0.27 mi</h4></td>
-                    <td class="content text-dark small">3.47 km<br><h4 class="small incr">+ 0.44 km</h4></td>
+                    <td class="content text-dark small">2.99 mi<br><h4 class="small incr">+ 0.27 mi</h4></td>
+                    <td class="content text-dark small">4.82 km<br><h4 class="small incr">+ 0.44 km</h4></td>
                     <td class="content text-dark"><a href="../../../state-highways/nj/36.php">NJ-36 - Navesink Ave</a>, Highlands, New Jersey 07732</td>
                     <td class="content text-dark">Monmouth CR 8, Highlands, New Jersey 07732</td>
                     <td class="content text-dark">End concurrency with NJ-36</td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">2.26 mi<br><h4 class="small incr">+ 0.11 mi</h4></td>
-                    <td class="content text-dark small">3.64 km<br><h4 class="small incr">+ 0.17 km</h4></td>
+                    <td class="content text-dark small">3.10 mi<br><h4 class="small incr">+ 0.11 mi</h4></td>
+                    <td class="content text-dark small">4.99 km<br><h4 class="small incr">+ 0.17 km</h4></td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Linden Ave, Highlands, New Jersey 07732</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">2.54 mi<br><h4 class="small incr">+ 0.28 mi</h4></td>
-                    <td class="content text-dark small">4.10 km<br><h4 class="small incr">+ 0.46 km</h4></td>
+                    <td class="content text-dark small">3.38 mi<br><h4 class="small incr">+ 0.28 mi</h4></td>
+                    <td class="content text-dark small">5.45 km<br><h4 class="small incr">+ 0.46 km</h4></td>
                     <td class="content text-dark">Monmouth CR 8 - Waterwitch Ave, Highlands, New Jersey 07732</td>
                     <td class="content text-dark">Waterwitch Ave, Highlands, New Jersey 07732</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">2.63 mi<br><h4 class="small incr">+ 0.09 mi</h4></td>
-                    <td class="content text-dark small">4.25 km<br><h4 class="small incr">+ 0.15 km</h4></td>
+                    <td class="content text-dark small">3.47 mi<br><h4 class="small incr">+ 0.09 mi</h4></td>
+                    <td class="content text-dark small">5.60 km<br><h4 class="small incr">+ 0.15 km</h4></td>
                     <td class="content text-dark">Monmouth CR 8 - Bay Ave, Highlands, New Jersey 07732</td>
                     <td class="content text-dark">Bay Ave, Highlands, New Jersey 07732</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">3.55 mi<br><h4 class="small incr">+ 0.92 mi</h4></td>
-                    <td class="content text-dark small">5.73 km<br><h4 class="small incr">+ 1.48 km</h4></td>
+                    <td class="content text-dark small">4.39 mi<br><h4 class="small incr">+ 0.92 mi</h4></td>
+                    <td class="content text-dark small">7.08 km<br><h4 class="small incr">+ 1.48 km</h4></td>
                     <td class="content text-dark"><a href="../../../state-highways/nj/36.php">NJ-36 - Navesink Ave</a>, Highlands, New Jersey 07732</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Route</td>

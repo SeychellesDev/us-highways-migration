@@ -168,88 +168,102 @@
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">30.37 mi<br><h4 class="small incr">+ 1.73 mi</h4></td>
+                    <td class="content text-dark small">30.39 mi<br><h4 class="small incr">+ 1.73 mi</h4></td>
                     <td class="content text-dark small">48.92 km<br><h4 class="small incr">+ 2.78 km</h4></td>
                     <td class="content text-dark"><a href="#cai8bussdal">I-8 Business - Tavern Rd</a>, Alpine, California 91901</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Exit 30</td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">33.24 mi<br><h4 class="small incr">+ 2.87 mi</h4></td>
+                    <td class="content text-dark small">33.26 mi<br><h4 class="small incr">+ 2.87 mi</h4></td>
                     <td class="content text-dark small">53.53 km<br><h4 class="small incr">+ 4.61 km</h4></td>
                     <td class="content text-dark"><a href="#cai8bussdal">I-8 Business - Willows Rd</a>, Alpine, California 91901</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Exit 33</td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">36.98 mi<br><h4 class="small incr">+ 3.74 mi</h4></td>
+                    <td class="content text-dark small">37.00 mi<br><h4 class="small incr">+ 3.74 mi</h4></td>
                     <td class="content text-dark small">59.55 km<br><h4 class="small incr">+ 6.02 km</h4></td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Kumeyaay Hwy, Descanso, California 91916</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">39.72 mi<br><h4 class="small incr">+ 2.74 mi</h4></td>
+                    <td class="content text-dark small">39.74 mi<br><h4 class="small incr">+ 2.74 mi</h4></td>
                     <td class="content text-dark small">63.96 km<br><h4 class="small incr">+ 4.41 km</h4></td>
                     <td class="content text-dark"><a href="../state-highways/ca/79.php">CA-79 - Japatul Valley Rd</a>, Descanso, California 91916</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Exit 40</td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">41.31 mi<br><h4 class="small incr">+ 1.59 mi</h4></td>
+                    <td class="content text-dark small">41.33 mi<br><h4 class="small incr">+ 1.59 mi</h4></td>
                     <td class="content text-dark small">66.53 km<br><h4 class="small incr">+ 2.57 km</h4></td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Kumeyaay Hwy, Guatay, California 91931</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">44.95 mi<br><h4 class="small incr">+ 3.64 mi</h4></td>
+                    <td class="content text-dark small">44.97 mi<br><h4 class="small incr">+ 3.64 mi</h4></td>
                     <td class="content text-dark small">72.39 km<br><h4 class="small incr">+ 5.86 km</h4></td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Kumeyaay Hwy, Pine Valley, California 91962</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">46.77 mi<br><h4 class="small incr">+ 1.82 mi</h4></td>
+                    <td class="content text-dark small">46.79 mi<br><h4 class="small incr">+ 1.82 mi</h4></td>
                     <td class="content text-dark small">75.32 km<br><h4 class="small incr">+ 2.93 km</h4></td>
                     <td class="content text-dark"><a href="../secondary-roads/ca/s/1.php">CA CR S1 - Old Hwy 80 (SB) / Sunrise Hwy (NB)</a>, Pine Valley, California 91962</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Exit 47</td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">52.53 mi<br><h4 class="small incr">+ 5.76 mi</h4></td>
+                    <td class="content text-dark small">52.55 mi<br><h4 class="small incr">+ 5.76 mi</h4></td>
                     <td class="content text-dark small">84.60 km<br><h4 class="small incr">+ 9.28 km</h4></td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Kumeyaay Hwy, Campo, California 91906</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">57.11 mi<br><h4 class="small incr">+ 4.58 mi</h4></td>
+                    <td class="content text-dark small">57.13 mi<br><h4 class="small incr">+ 4.58 mi</h4></td>
                     <td class="content text-dark small">91.97 km<br><h4 class="small incr">+ 7.37 km</h4></td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Kumeyaay Hwy, Pine Valley, California 91962</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">60.70 mi<br><h4 class="small incr">+ 3.59 mi</h4></td>
+                    <td class="content text-dark small">60.72 mi<br><h4 class="small incr">+ 3.59 mi</h4></td>
                     <td class="content text-dark small">97.74 km<br><h4 class="small incr">+ 5.77 km</h4></td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Kumeyaay Hwy, Boulevard, California 91906</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">65.38 mi<br><h4 class="small incr">+ 4.68 mi</h4></td>
+                    <td class="content text-dark small">65.40 mi<br><h4 class="small incr">+ 4.68 mi</h4></td>
                     <td class="content text-dark small">105.27 km<br><h4 class="small incr">+ 7.53 km</h4></td>
                     <td class="content text-dark"><a href="../state-highways/ca/94.php">CA-94 - Ribbonwood Rd</a>, Boulevard, California 91906</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Exit 65</td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">67.31 mi<br><h4 class="small incr">+ 1.93 mi</h4></td>
+                    <td class="content text-dark small">67.33 mi<br><h4 class="small incr">+ 1.93 mi</h4></td>
                     <td class="content text-dark small">108.38 km<br><h4 class="small incr">+ 3.11 km</h4></td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Kumeyaay Hwy, Jacumba Hot Springs, California 91934</td>
                     <td class="content text-dark">Exit 65</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">77.24 mi<br><h4 class="small incr">+ 9.91 mi</h4></td>
+                    <td class="content text-dark small">124.32 km<br><h4 class="small incr">+ 15.94 km</h4></td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Kumeyaay Hwy, Ocotillo, California 92259</td>
+                    <td class="content text-dark">End San Diego County<br>Start Imperial County</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">79.03 mi<br><h4 class="small incr">+ 1.79 mi</h4></td>
+                    <td class="content text-dark small">127.20 km<br><h4 class="small incr">+ 2.88 km</h4></td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Kumeyaay Hwy, Ocotillo, California 92259</td>
+                    <td class="content text-dark">End San Diego County<br>Start Imperial County</td>
                 </tr>
             </tbody>
             <?php include "../../../../static/endtable.php"; ?>

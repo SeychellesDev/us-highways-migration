@@ -37,7 +37,7 @@
                 <tr>
                     <td class="content text-dark small">1.92 mi<br><h4 class="small incr">+ 0.66 mi</h4></td>
                     <td class="content text-dark small">3.08 km<br><h4 class="small incr">+ 1.06 km</h4></td>
-                    <td class="content text-dark"><a href="#njcr6smo">Monmouth CR 6 South - Stone Rd</a>, Keyport, New Jersey 07730</td>
+                    <td class="content text-dark"><a href="#njcr6spurmo">Monmouth CR 6 South - Stone Rd</a>, Keyport, New Jersey 07730</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -57,35 +57,35 @@
                 </tr>
             <?php include "../../../../static/endtable.php"; ?>
             <hr>
-            <h1 class="header" id="njcr6smo">Monmouth County Route 6 South</h1>
+            <h1 class="header" id="njcr6spurmo">Monmouth County Route 6 Spur</h1>
             <h2 class="content text-dark">New Jersey Monmouth County Route 6 (Monmouth CR 6) splits into two roads near the Keyport-Union Beach border. It is 2.86 mi, or 4.60 km, long and connects Monmouth CR 6 to NJ-36.</h2>
             <h4 class="content text-dark">Note: Mile and Kilometer measurements may not be exact.</h4>
             
             <?php include "../../../../static/table.php"; ?>
                 <tr>
-                    <td class="content text-dark small">1.92 mi</td>
-                    <td class="content text-dark small">3.08 km</td>
+                    <td class="content text-dark small">0.00 mi</td>
+                    <td class="content text-dark small">0.00 km</td>
                     <td class="content text-dark"><a href="#njcr6mo">Monmouth CR 6 - First St</a>, Keyport, New Jersey 07730</td>
                     <td class="content text-dark">Stone Rd, Keyport, New Jersey 07730</td>
                     <td class="content text-dark">Start of Alternate Route</td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">2.01 mi<br><h4 class="small incr">+ 0.09 mi</h4></td>
-                    <td class="content text-dark small">3.23 km<br><h4 class="small incr">+ 0.15 km</h4></td>
+                    <td class="content text-dark small">0.09 mi<br><h4 class="small incr">+ 0.09 mi</h4></td>
+                    <td class="content text-dark small">0.15 km<br><h4 class="small incr">+ 0.15 km</h4></td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Stone Rd, Union Beach, New Jersey 07735</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">2.22 mi<br><h4 class="small incr">+ 0.21 mi</h4></td>
-                    <td class="content text-dark small">3.57 km<br><h4 class="small incr">+ 0.34 km</h4></td>
+                    <td class="content text-dark small">0.30 mi<br><h4 class="small incr">+ 0.21 mi</h4></td>
+                    <td class="content text-dark small">0.49 km<br><h4 class="small incr">+ 0.34 km</h4></td>
                     <td class="content text-dark"><a href="39.php">Monmouth CR 39 - Florence Ave</a>, Union Beach, New Jersey 07735</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">2.86 mi<br><h4 class="small incr">+ 0.64 mi</h4></td>
-                    <td class="content text-dark small">4.60 km<br><h4 class="small incr">+ 1.03 km</h4></td>
+                    <td class="content text-dark small">0.94 mi<br><h4 class="small incr">+ 0.64 mi</h4></td>
+                    <td class="content text-dark small">1.52 km<br><h4 class="small incr">+ 1.03 km</h4></td>
                     <td class="content text-dark"><a href="../../../state-highways/nj/36.php">NJ-36</a>, Union Beach, New Jersey 07735</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Alternate Route</td>

@@ -251,6 +251,13 @@
                     <td class="content text-dark">Kumeyaay Hwy, Jacumba Hot Springs, California 91934</td>
                     <td class="content text-dark">Exit 65</td>
                 </tr>
+                <tr>
+                    <td class="content text-dark small">67.31 mi<br><h4 class="small incr">+ 1.93 mi</h4></td>
+                    <td class="content text-dark small">108.38 km<br><h4 class="small incr">+ 3.11 km</h4></td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Kumeyaay Hwy, Jacumba Hot Springs, California 91934</td>
+                    <td class="content text-dark">Exit 65</td>
+                </tr>
             </tbody>
             <?php include "../../../../static/endtable.php"; ?>
             <hr>

@@ -2405,7 +2405,7 @@
                 <tr>
                     <td class="content text-dark small">581.94 mi<br><h4 class="small incr">+ 0.67 mi</h4></td>
                     <td class="content text-dark small">936.65 km<br><h4 class="small incr">+ 1.09 km</h4></td>
-                    <td class="content text-dark"><a href="#gaus1buswa">US-1 Business - Memorial Dr (NB)</a> (concurrent with <a href="23.php#gaus23buswa">US-23 Business</a> & <a href="../state-highways/ga/4.php#gasr4buswa">GA-4 Business</a>), Waycross, Georgia 31503<br><a href="82.php">US-82 - Brunswick Hwy (EB)</a> (concurrent with <a href="../state-highways/ga/520.php">GA-520</a>), Waycross, Georgia 31503</td>
+                    <td class="content text-dark"><a href="#gaus1buswa">US-1 Business - Memorial Dr</a> (concurrent with <a href="23.php#gaus23buswa">US-23 Business</a> & <a href="../state-highways/ga/4.php#gasr4buswa">GA-4 Business</a>), Waycross, Georgia 31503 (NB)<br><a href="82.php">US-82 - Brunswick Hwy</a> (concurrent with <a href="../state-highways/ga/520.php">GA-520</a>), Waycross, Georgia 31503 (EB)</td>
                     <td class="content text-dark">SE Georgia Pkwy, Waycross, Georgia 31503</td>
                     <td class="content text-dark">Start concurrency with US-82 & GA-520</td>
                 </tr>

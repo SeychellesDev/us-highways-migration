@@ -158,7 +158,7 @@
                     <td class="content text-dark small">20.13 km<br><h4 class="small incr">+ 1.84 km</h4></td>
                     <td class="content text-dark"><a href="../us-highways/441.php">US-441</a> (concurrent with <a href="../state-highways/fl/7.php">FL-7</a>), Miami Gardens, Florida 33169 (NB)<br><a href="../state-highways/fl/91.php">FL-91 - Florida's Tpke</a>, Miami Gardens, Florida 33169 (NB)<br><a href="../state-highways/fl/826.php">FL-826 - Palmetto Expy</a>, Miami Gardens, Florida 33169 (WB)<br><a href="../state-highways/fl/826.php">FL-826 - NW 167th St</a>, North Miami Beach, Florida 33162 (EB)</td>
                     <td class="content text-dark"></td>
-                    <td class="content text-dark">Exit 12 (SB) / 12A/12B/12C (NB)</td>
+                    <td class="content text-dark">Exit 12 (SB)<br>Exit 12A/12B/12C (NB)</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">13.00 mi<br><h4 class="small incr">+ 0.49 mi</h4></td>

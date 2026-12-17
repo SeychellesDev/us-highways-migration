@@ -13,10 +13,12 @@ for mapping:
 5. follow road along eastbound/northbound route (in case of multi-lane roads with dividers)
 6. stop at every intersection with a numbered route
 7. zoom out and log mile distance and kilometer distance rounded to nearest hundredth
-8. follow the table template
-9. for partial intersections, directions have a priority of southbound, then northbound, then westbound, then eastbound (for good example, see us-highways/1.php:2408)
-10. for concurrencies, roads have a priority of interstates, then united states highways, then state highways, than county/secondary routes
-11. for alternate routes, the format is state - type - number - alt - count(y/ies). alternate routes across state lines have different ids. see [samples.txt](./samples.txt) for samples
+8. follow the [table template](./static/table.php)
+9. for partial intersections, directions have a priority of southbound, then northbound, then westbound, then eastbound. see [samples.txt](./samples.txt) for samples
+10. for directions, sign bound before road name if the road intersects that bound only, after road name if the road name changes based on intersection direction, and after the zip code if there are multiple roads at this intersection.see [samples.txt](./samples.txt) for samples
+11. for notes, the order is start route, exits, start state, start county, start concurrency. see [samples.txt](./samples.txt) for samples.
+12. for concurrencies, roads have a priority of interstates, then united states highways, then state highways, than county/secondary routes. see [samples.txt](./samples.txt) for samples
+13. for alternate routes, the format is state - type - number - alt - count(y/ies). alternate routes across state lines have different ids. see [samples.txt](./samples.txt) for samples
 
 for images:
 

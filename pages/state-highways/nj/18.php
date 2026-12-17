@@ -108,20 +108,20 @@
                     <td class="content text-dark small">10.66 mi<br><h4 class="small incr">+ 1.23 mi</h4></td>
                     <td class="content text-dark small">17.13 km<br><h4 class="small incr">+ 1.98 km</h4></td>
                     <td class="content text-dark"></td>
-                    <td class="content text-dark">NJ-18, Colts Neck, New Jersey 07722</td>
+                    <td class="content text-dark">NJ-18, Colts Neck Township, New Jersey 07722</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">13.92 mi<br><h4 class="small incr">+ 3.26 mi</h4></td>
                     <td class="content text-dark small">22.38 km<br><h4 class="small incr">+ 5.25 km</h4></td>
-                    <td class="content text-dark"><a href="34.php">NJ-34</a>, Colts Neck, New Jersey 07722</td>
+                    <td class="content text-dark"><a href="34.php">NJ-34</a>, Colts Neck Township, New Jersey 07722</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Exit 19A/19B</td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">17.22 mi<br><h4 class="small incr">+ 3.30 mi</h4></td>
                     <td class="content text-dark small">27.70 km<br><h4 class="small incr">+ 5.32 km</h4></td>
-                    <td class="content text-dark"><a href="../../secondary-roads/nj/537.php">NJ CR 537 - Colts Neck Rd</a>, Colts Neck, New Jersey 07722</td>
+                    <td class="content text-dark"><a href="../../secondary-roads/nj/537.php">NJ CR 537 - Colts Neck Rd</a>, Colts Neck Township, New Jersey 07722</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Exit 22A/22B</td>
                 </tr>

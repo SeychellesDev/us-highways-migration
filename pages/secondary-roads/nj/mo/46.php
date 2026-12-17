@@ -45,13 +45,13 @@
                     <td class="content text-dark small">3.84 mi<br><h4 class="small incr">+ 0.89 mi</h4></td>
                     <td class="content text-dark small">6.18 km<br><h4 class="small incr">+ 1.43 km</h4></td>
                     <td class="content text-dark"></td>
-                    <td class="content text-dark">Dutch Lane Rd, Colts Neck, New Jersey 07722</td>
+                    <td class="content text-dark">Dutch Lane Rd, Colts Neck Township, New Jersey 07722</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">4.94 mi<br><h4 class="small incr">+ 1.10 mi</h4></td>
                     <td class="content text-dark small">7.95 km<br><h4 class="small incr">+ 1.77 km</h4></td>
-                    <td class="content text-dark"><a href="4.php">Monmouth CR 4 - Crine Rd</a>, Colts Neck, New Jersey 07722</td>
+                    <td class="content text-dark"><a href="4.php">Monmouth CR 4 - Crine Rd</a>, Colts Neck Township, New Jersey 07722</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Route</td>
                 </tr>

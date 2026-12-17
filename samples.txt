@@ -1,3 +1,24 @@
+intersections
+US-1 Business - Memorial Dr (concurrent with US-23 Business & GA-4 Business), Waycross, Georgia 31503 (NB)<br>US-82 - Brunswick Hwy (concurrent with GA-520), Waycross, Georgia 31503 (EB)</td>
+
+directions
+I-95 (NB) - Delaware Expy only intersects the northbound lanes of I-95.
+NJ CR 537 - Market St (WB) / Federal St (EB) indicates that NJ CR 537 has a different name depending which direction you are traveling.
+Coffee CR 376, Elba, Alabama 36323 (WB)<br>AL-166, Elba, Alabama 36323 intersects Coffee CR 376 westbound and AL-166 eastbound.
+
+
+notes
+Start of Route<br>Start US-1 in Florida<br>Start Monroe County<br>Start concurrency with FL-5
+Start of Route<br>Exit 1A/1B (SB)<br>Start I-676 in New Jersey<br>Start Camden County
+End concurrency with FL-A1A<br>Start concurrency with FL-836
+End US-1 in Florida<br>Start US-1 in Georgia<br>End Nassau County<br>Start Charlton County<br>End concurrency with FL-15<br>Start concurrency with GA-4 & GA-15
+End I-676 in Pennsylvania<br>End Philadelphia County<br>End concurrency with US-30<br>End of Route
+
+concurrencies
+Start concurrency with I-99 & US-220
+Start concurrency with US-52 Truck, SC-9 Truck, & Chesterfield CR 326
+
+alternate routes
 ./interstates/95.php#fli95expmdbrpb is I-95 Express in Miami-Dade, Broward, and Palm Beach Counties, Florida.
 ./us-highways/1.php#flus1altdv is US-1 Alternate in Duval County, Florida.
 ./us-highways/9.php#njus9wbe is US-9W in Bergen County, New Jersey.

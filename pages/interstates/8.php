@@ -262,6 +262,27 @@
                     <td class="content text-dark small">79.03 mi<br><h4 class="small incr">+ 1.79 mi</h4></td>
                     <td class="content text-dark small">127.20 km<br><h4 class="small incr">+ 2.88 km</h4></td>
                     <td class="content text-dark"></td>
+                    <td class="content text-dark">Kumeyaay Hwy, Jacumba Hot Springs, California 91934</td>
+                    <td class="content text-dark">End Imperial County<br>Start San Diego County</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">79.33 mi<br><h4 class="small incr">+ 0.30 mi</h4></td>
+                    <td class="content text-dark small">127.68 km<br><h4 class="small incr">+ 0.48 km</h4></td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Kumeyaay Hwy, Ocotillo, California 92259</td>
+                    <td class="content text-dark">End San Diego County<br>Start Imperial County</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">79.51 mi<br><h4 class="small incr">+ 0.18 mi</h4></td>
+                    <td class="content text-dark small">127.97 km<br><h4 class="small incr">+ 0.29 km</h4></td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Kumeyaay Hwy, Jacumba Hot Springs, California 91934</td>
+                    <td class="content text-dark">End Imperial County<br>Start San Diego County</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">79.92 mi<br><h4 class="small incr">+ 0.41 mi</h4></td>
+                    <td class="content text-dark small">128.63 km<br><h4 class="small incr">+ 0.66 km</h4></td>
+                    <td class="content text-dark"></td>
                     <td class="content text-dark">Kumeyaay Hwy, Ocotillo, California 92259</td>
                     <td class="content text-dark">End San Diego County<br>Start Imperial County</td>
                 </tr>
@@ -347,50 +368,50 @@
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">1.66 mi<br><h4 class="small incr">+ 1.56 mi</h4></td>
-                    <td class="content text-dark small">2.67 km<br><h4 class="small incr">+ 2.50 km</h4></td>
+                    <td class="content text-dark small">3.22 mi<br><h4 class="small incr">+ 1.56 mi</h4></td>
+                    <td class="content text-dark small">5.17 km<br><h4 class="small incr">+ 2.50 km</h4></td>
                     <td class="content text-dark"><a href="../secondary-roads/ca/s/17.php">CA CR S17 - Jamacha Rd (SB) / N 2nd St (NB)</a>, El Cajon, California 92020</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">2.38 mi<br><h4 class="small incr">+ 0.72 mi</h4></td>
-                    <td class="content text-dark small">3.83 km<br><h4 class="small incr">+ 1.16 km</h4></td>
+                    <td class="content text-dark small">3.94 mi<br><h4 class="small incr">+ 0.72 mi</h4></td>
+                    <td class="content text-dark small">6.33 km<br><h4 class="small incr">+ 1.16 km</h4></td>
                     <td class="content text-dark"><a href="#cai8">I-8 - Kumeyaay Hwy</a>, El Cajon, California 92020</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">3.71 mi<br><h4 class="small incr">+ 1.33 mi</h4></td>
-                    <td class="content text-dark small">5.97 km<br><h4 class="small incr">+ 2.14 km</h4></td>
+                    <td class="content text-dark small">5.27 mi<br><h4 class="small incr">+ 1.33 mi</h4></td>
+                    <td class="content text-dark small">8.47 km<br><h4 class="small incr">+ 2.14 km</h4></td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">I-8 Business, El Cajon, California 92020</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">4.00 mi<br><h4 class="small incr">+ 0.29 mi</h4></td>
-                    <td class="content text-dark small">6.43 km<br><h4 class="small incr">+ 0.46 km</h4></td>
+                    <td class="content text-dark small">5.56 mi<br><h4 class="small incr">+ 0.29 mi</h4></td>
+                    <td class="content text-dark small">8.93 km<br><h4 class="small incr">+ 0.46 km</h4></td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">I-8 Business, Winter Gardens, California 92021</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">4.81 mi<br><h4 class="small incr">+ 0.81 mi</h4></td>
-                    <td class="content text-dark small">7.73 km<br><h4 class="small incr">+ 1.30 km</h4></td>
+                    <td class="content text-dark small">6.37 mi<br><h4 class="small incr">+ 0.81 mi</h4></td>
+                    <td class="content text-dark small">10.23 km<br><h4 class="small incr">+ 1.30 km</h4></td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">I-8 Business, Lakeside, California 92040</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">6.51 mi<br><h4 class="small incr">+ 1.70 mi</h4></td>
-                    <td class="content text-dark small">10.47 km<br><h4 class="small incr">+ 2.74 km</h4></td>
+                    <td class="content text-dark small">8.07 mi<br><h4 class="small incr">+ 1.70 mi</h4></td>
+                    <td class="content text-dark small">12.97 km<br><h4 class="small incr">+ 2.74 km</h4></td>
                     <td class="content text-dark">I-8 Business - Lake Jennings Park Rd, Lakeside, California 92040</td>
                     <td class="content text-dark">Lake Jennings Park Rd, Lakeside, California 92040</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">6.83 mi<br><h4 class="small incr">+ 0.32 mi</h4></td>
-                    <td class="content text-dark small">10.99 km<br><h4 class="small incr">+ 0.52 km</h4></td>
+                    <td class="content text-dark small">8.39 mi<br><h4 class="small incr">+ 0.32 mi</h4></td>
+                    <td class="content text-dark small">13.49 km<br><h4 class="small incr">+ 0.52 km</h4></td>
                     <td class="content text-dark"><a href="#i8">I-8 - Kumeyaay Hwy</a>, Lakeside, California 92040</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Business Route</td>
@@ -426,7 +447,7 @@
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">3.54 mi<br><h4 class="small incr">+ 0.23 mi</h4></td>
+                    <td class="content text-dark small">3.44 mi<br><h4 class="small incr">+ 0.23 mi</h4></td>
                     <td class="content text-dark small">5.53 km<br><h4 class="small incr">+ 0.37 km</h4></td>
                     <td class="content text-dark"><a href="#i8">I-8 - Kumeyaay Hwy</a>, Alpine, California 91901</td>
                     <td class="content text-dark"></td>

@@ -35,9 +35,9 @@
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
-                    <td class="content text-dark small">3.43 mi<br><h4 class="small incr">+ 0.03 mi</h4></td>
-                    <td class="content text-dark small">5.51 km<br><h4 class="small incr">+ 0.04 km</h4></td>
-                    <td class="content text-dark"><a href="444.php">NJ-444 (NB) - Garden State Pkwy</a>, Lakewood, New Jersey 08701</td>
+                    <td class="content text-dark small">3.40 mi<br><h4 class="small incr">+ 0.16 mi</h4></td>
+                    <td class="content text-dark small">5.46 km<br><h4 class="small incr">+ 0.26 km</h4></td>
+                    <td class="content text-dark"><a href="444.php">NJ-444 (SB) - Garden State Pkwy</a>, Lakewood, New Jersey 08701</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
@@ -67,13 +67,6 @@
                     <td class="content text-dark small">11.74 km<br><h4 class="small incr">+ 3.38 km</h4></td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Ocean Rd, Brick Township, New Jersey 08724</td>
-                    <td class="content text-dark"></td>
-                </tr>
-                <tr>
-                    <td class="content text-dark small">7.37 mi<br><h4 class="small incr">+ 0.08 mi</h4></td>
-                    <td class="content text-dark small">11.86 km<br><h4 class="small incr">+ 0.12 km</h4></td>
-                    <td class="content text-dark"></td>
-                    <td class="content text-dark">Ocean Rd, Point Pleasant, New Jersey 08742</td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>

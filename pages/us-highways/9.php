@@ -4500,14 +4500,14 @@
                 </tr>
                 <tr>
                     <td class="content text-dark small">0.42 mi<br><h4 class="small incr">+ 0.42 mi</h4></td>
-                    <td class="content text-dark small">0.65 km<br><h4 class="small incr">+ 0.65 km</h4></td>
+                    <td class="content text-dark small">0.68 km<br><h4 class="small incr">+ 0.68 km</h4></td>
                     <td class="content text-dark"><a href="../secondary-roads/nj/cm/662.php">Cape May CR 662 - N Old Tuckahoe Rd</a>, Upper Township, New Jersey 08230</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">1.96 mi<br><h4 class="small incr">+ 1.54 mi</h4></td>
-                    <td class="content text-dark small">3.12 km<br><h4 class="small incr">+ 2.47 km</h4></td>
+                    <td class="content text-dark small">3.15 km<br><h4 class="small incr">+ 2.47 km</h4></td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Spur</td>
@@ -5223,575 +5223,575 @@
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">69.05 mi<br><h4 class="small incr">+ 0.78 mi</h4></td>
-                            <td class="content text-dark small">111.15 km<br><h4 class="small incr">+ 1.26 km</h4></td>
+                            <td class="content text-dark small">69.83 mi<br><h4 class="small incr">+ 0.78 mi</h4></td>
+                            <td class="content text-dark small">112.41 km<br><h4 class="small incr">+ 1.26 km</h4></td>
                             <td class="content text-dark"><a href="44.php">US-44</a> (concurrent with <a href="../state-highways/ny/55.php">NY-55</a>), Lloyd, New York 12528</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">Start concurrency with US-44 & NY-55</td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">69.69 mi<br><h4 class="small incr">+ 0.64 mi</h4></td>
-                            <td class="content text-dark small">112.18 km<br><h4 class="small incr">+ 1.03 km</h4></td>
+                            <td class="content text-dark small">70.47 mi<br><h4 class="small incr">+ 0.64 mi</h4></td>
+                            <td class="content text-dark small">113.44 km<br><h4 class="small incr">+ 1.03 km</h4></td>
                             <td class="content text-dark"><a href="44.php">US-44 - Milton Ave</a> (concurrent with <a href="../state-highways/ny/55.php">NY-55</a>), Lloyd, New York 12528</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">End concurrency with US-44 & NY-55</td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">71.51 mi<br><h4 class="small incr">+ 1.82 mi</h4></td>
-                            <td class="content text-dark small">115.11 km<br><h4 class="small incr">+ 2.93 km</h4></td>
+                            <td class="content text-dark small">72.29 mi<br><h4 class="small incr">+ 1.82 mi</h4></td>
+                            <td class="content text-dark small">116.37 km<br><h4 class="small incr">+ 2.93 km</h4></td>
                             <td class="content text-dark"><a href="../state-highways/ny/299.php">NY-299</a>, Lloyd, New York 12528</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">72.14 mi<br><h4 class="small incr">+ 0.63 mi</h4></td>
-                            <td class="content text-dark small">116.12 km<br><h4 class="small incr">+ 1.01 km</h4></td>
+                            <td class="content text-dark small">72.92 mi<br><h4 class="small incr">+ 0.63 mi</h4></td>
+                            <td class="content text-dark small">117.38 km<br><h4 class="small incr">+ 1.01 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ul/15.php">Ulster CR 15 - N Riverside Rd</a>, Lloyd, New York 12528</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">73.43 mi<br><h4 class="small incr">+ 1.29 mi</h4></td>
-                            <td class="content text-dark small">118.20 km<br><h4 class="small incr">+ 2.08 km</h4></td>
+                            <td class="content text-dark small">74.21 mi<br><h4 class="small incr">+ 1.29 mi</h4></td>
+                            <td class="content text-dark small">119.46 km<br><h4 class="small incr">+ 2.08 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">N US-9W, Esopus, New York 12429</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">76.32 mi<br><h4 class="small incr">+ 2.89 mi</h4></td>
-                            <td class="content text-dark small">122.85 km<br><h4 class="small incr">+ 4.65 km</h4></td>
+                            <td class="content text-dark small">77.10 mi<br><h4 class="small incr">+ 2.89 mi</h4></td>
+                            <td class="content text-dark small">124.11 km<br><h4 class="small incr">+ 4.65 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">Broadway, Esopus, New York 12429</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">77.51 mi<br><h4 class="small incr">+ 1.19 mi</h4></td>
-                            <td class="content text-dark small">124.76 km<br><h4 class="small incr">+ 1.91 km</h4></td>
+                            <td class="content text-dark small">78.29 mi<br><h4 class="small incr">+ 1.19 mi</h4></td>
+                            <td class="content text-dark small">126.02 km<br><h4 class="small incr">+ 1.91 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ul/16.php">Ulster CR 16 - Old Post Rd</a>, Esopus, New York 12429</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">79.61 mi<br><h4 class="small incr">+ 2.10 mi</h4></td>
-                            <td class="content text-dark small">128.14 km<br><h4 class="small incr">+ 3.38 km</h4></td>
+                            <td class="content text-dark small">80.39 mi<br><h4 class="small incr">+ 2.10 mi</h4></td>
+                            <td class="content text-dark small">129.40 km<br><h4 class="small incr">+ 3.38 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ul/24.php">Ulster CR 24 - River Rd</a>, Esopus, New York 12429</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">Start concurrency with Ulster CR 24</td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">79.72 mi<br><h4 class="small incr">+ 0.11 mi</h4></td>
-                            <td class="content text-dark small">128.32 km<br><h4 class="small incr">+ 0.18 km</h4></td>
+                            <td class="content text-dark small">80.50 mi<br><h4 class="small incr">+ 0.11 mi</h4></td>
+                            <td class="content text-dark small">129.58 km<br><h4 class="small incr">+ 0.18 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ul/24.php">Ulster CR 24 - Ulster Ave</a>, Esopus, New York 12429</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">End concurrency with Ulster CR 24</td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">81.62 mi<br><h4 class="small incr">+ 1.90 mi</h4></td>
-                            <td class="content text-dark small">131.37 km<br><h4 class="small incr">+ 3.05 km</h4></td>
+                            <td class="content text-dark small">82.40 mi<br><h4 class="small incr">+ 1.90 mi</h4></td>
+                            <td class="content text-dark small">132.63 km<br><h4 class="small incr">+ 3.05 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ul/124.php">Ulster CR 124 - Ulster Ave</a>, Esopus, New York 12429</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">82.69 mi<br><h4 class="small incr">+ 1.07 mi</h4></td>
-                            <td class="content text-dark small">133.09 km<br><h4 class="small incr">+ 1.72 km</h4></td>
+                            <td class="content text-dark small">83.47 mi<br><h4 class="small incr">+ 1.07 mi</h4></td>
+                            <td class="content text-dark small">134.35 km<br><h4 class="small incr">+ 1.72 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ul/24.php">Ulster CR 24 - River Rd</a>, Esopus, New York 12429</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">83.18 mi<br><h4 class="small incr">+ 0.49 mi</h4></td>
-                            <td class="content text-dark small">133.88 km<br><h4 class="small incr">+ 0.79 km</h4></td>
+                            <td class="content text-dark small">83.96 mi<br><h4 class="small incr">+ 0.49 mi</h4></td>
+                            <td class="content text-dark small">135.14 km<br><h4 class="small incr">+ 0.79 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ul/25.php">Ulster CR 25 - Salem St</a>, Esopus, New York 12429</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">83.54 mi<br><h4 class="small incr">+ 0.36 mi</h4></td>
-                            <td class="content text-dark small">134.46 km<br><h4 class="small incr">+ 0.58 km</h4></td>
+                            <td class="content text-dark small">84.32 mi<br><h4 class="small incr">+ 0.36 mi</h4></td>
+                            <td class="content text-dark small">135.72 km<br><h4 class="small incr">+ 0.58 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ref/984.php#nyrr984d">NY-984D - Old US-9W</a>, Esopus, New York 12429</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">83.99 mi<br><h4 class="small incr">+ 0.45 mi</h4></td>
-                            <td class="content text-dark small">135.19 km<br><h4 class="small incr">+ 0.73 km</h4></td>
+                            <td class="content text-dark small">84.77 mi<br><h4 class="small incr">+ 0.45 mi</h4></td>
+                            <td class="content text-dark small">136.45 km<br><h4 class="small incr">+ 0.73 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">Frank Koenig Blvd, Kingston, New York 12401</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">85.83 mi<br><h4 class="small incr">+ 1.84 mi</h4></td>
-                            <td class="content text-dark small">138.15 km<br><h4 class="small incr">+ 2.96 km</h4></td>
+                            <td class="content text-dark small">86.61 mi<br><h4 class="small incr">+ 1.84 mi</h4></td>
+                            <td class="content text-dark small">139.41 km<br><h4 class="small incr">+ 2.96 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">Frank Koenig Blvd, Ulster, New York 12401</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">85.89 mi<br><h4 class="small incr">+ 0.06 mi</h4></td>
-                            <td class="content text-dark small">138.25 km<br><h4 class="small incr">+ 0.10 km</h4></td>
+                            <td class="content text-dark small">86.67 mi<br><h4 class="small incr">+ 0.06 mi</h4></td>
+                            <td class="content text-dark small">139.51 km<br><h4 class="small incr">+ 0.10 km</h4></td>
                             <td class="content text-dark">US-9W - Flatbush Rd (concurrent with <a href="../state-highways/ny/32.php">NY-32</a>), Ulster, New York 12401 (WB)<br><a href="../state-highways/ny/32.php">NY-32 - Flatbush Rd</a>, Ulster, New York 12401 (EB)</td>
                             <td class="content text-dark">Flatbush Rd, Ulster, New York 12401</td>
                             <td class="content text-dark">Start concurrency with NY-32</td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">86.13 mi<br><h4 class="small incr">+ 0.24 mi</h4></td>
-                            <td class="content text-dark small">138.64 km<br><h4 class="small incr">+ 0.39 km</h4></td>
+                            <td class="content text-dark small">86.91 mi<br><h4 class="small incr">+ 0.24 mi</h4></td>
+                            <td class="content text-dark small">139.90 km<br><h4 class="small incr">+ 0.39 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">Flatbush Rd, Kingston, New York 12401</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">86.17 mi<br><h4 class="small incr">+ 0.04 mi</h4></td>
-                            <td class="content text-dark small">138.70 km<br><h4 class="small incr">+ 0.06 km</h4></td>
+                            <td class="content text-dark small">86.95 mi<br><h4 class="small incr">+ 0.04 mi</h4></td>
+                            <td class="content text-dark small">139.96 km<br><h4 class="small incr">+ 0.06 km</h4></td>
                             <td class="content text-dark">US-9W - E Chester St, Kingston, New York 12401</td>
                             <td class="content text-dark">E Chester St, Kingston, New York 12401</td>
                             <td class="content text-dark">End concurrency with NY-32</td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">86.30 mi<br><h4 class="small incr">+ 0.13 mi</h4></td>
-                            <td class="content text-dark small">138.91 km<br><h4 class="small incr">+ 0.21 km</h4></td>
+                            <td class="content text-dark small">87.08 mi<br><h4 class="small incr">+ 0.13 mi</h4></td>
+                            <td class="content text-dark small">140.17 km<br><h4 class="small incr">+ 0.21 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">E Chester St, Ulster, New York 12401</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">87.64 mi<br><h4 class="small incr">+ 1.34 mi</h4></td>
-                            <td class="content text-dark small">141.06 km<br><h4 class="small incr">+ 2.15 km</h4></td>
+                            <td class="content text-dark small">88.42 mi<br><h4 class="small incr">+ 1.34 mi</h4></td>
+                            <td class="content text-dark small">142.32 km<br><h4 class="small incr">+ 2.15 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ref/981.php#nyrr981m">NY-981M - Ulster Ave</a>, Ulster, New York 12401</td>
                             <td class="content text-dark">Ulster Ave, Ulster, New York 12401</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">87.72 mi<br><h4 class="small incr">+ 0.08 mi</h4></td>
-                            <td class="content text-dark small">141.19 km<br><h4 class="small incr">+ 0.13 km</h4></td>
+                            <td class="content text-dark small">88.50 mi<br><h4 class="small incr">+ 0.08 mi</h4></td>
+                            <td class="content text-dark small">142.45 km<br><h4 class="small incr">+ 0.13 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ul/157.php">Ulster CR 157 - Boices Ln</a>, Ulster, New York 12401</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">88.55 mi<br><h4 class="small incr">+ 0.83 mi</h4></td>
-                            <td class="content text-dark small">142.52 km<br><h4 class="small incr">+ 1.33 km</h4></td>
+                            <td class="content text-dark small">89.33 mi<br><h4 class="small incr">+ 0.83 mi</h4></td>
+                            <td class="content text-dark small">143.78 km<br><h4 class="small incr">+ 1.33 km</h4></td>
                             <td class="content text-dark"><a href="209.php">US-209</a>, Ulster, New York 12401 (WB)<br><a href="../state-highways/ny/199.php">NY-199</a>, Ulster, New York 12401 (EB)</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">89.64 mi<br><h4 class="small incr">+ 1.09 mi</h4></td>
-                            <td class="content text-dark small">144.27 km<br><h4 class="small incr">+ 1.75 km</h4></td>
+                            <td class="content text-dark small">90.42 mi<br><h4 class="small incr">+ 1.09 mi</h4></td>
+                            <td class="content text-dark small">145.53 km<br><h4 class="small incr">+ 1.75 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ul/31.php">Ulster CR 31 - Leggs Mills Rd</a>, Ulster, New York 12401</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">90.19 mi<br><h4 class="small incr">+ 0.55 mi</h4></td>
-                            <td class="content text-dark small">145.16 km<br><h4 class="small incr">+ 0.89 km</h4></td>
+                            <td class="content text-dark small">90.97 mi<br><h4 class="small incr">+ 0.55 mi</h4></td>
+                            <td class="content text-dark small">146.42 km<br><h4 class="small incr">+ 0.89 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">N US-9W, Ulster, New York 12401</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">91.65 mi<br><h4 class="small incr">+ 1.46 mi</h4></td>
-                            <td class="content text-dark small">147.51 km<br><h4 class="small incr">+ 2.35 km</h4></td>
+                            <td class="content text-dark small">92.43 mi<br><h4 class="small incr">+ 1.46 mi</h4></td>
+                            <td class="content text-dark small">148.77 km<br><h4 class="small incr">+ 2.35 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">N US-9W, Saugerties, New York 12477</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">93.10 mi<br><h4 class="small incr">+ 1.45 mi</h4></td>
-                            <td class="content text-dark small">149.84 km<br><h4 class="small incr">+ 2.33 km</h4></td>
+                            <td class="content text-dark small">93.88 mi<br><h4 class="small incr">+ 1.45 mi</h4></td>
+                            <td class="content text-dark small">151.10 km<br><h4 class="small incr">+ 2.33 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ul/32.php">Ulster CR 32 - Glasco Tpke</a>, Saugerties, New York 12477</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">Start concurrency with Ulster CR 32</td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">93.56 mi<br><h4 class="small incr">+ 0.46 mi</h4></td>
-                            <td class="content text-dark small">150.57 km<br><h4 class="small incr">+ 0.73 km</h4></td>
+                            <td class="content text-dark small">94.34 mi<br><h4 class="small incr">+ 0.46 mi</h4></td>
+                            <td class="content text-dark small">151.83 km<br><h4 class="small incr">+ 0.73 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ul/32.php">Ulster CR 32 - Glasco Tpke</a>, Saugerties, New York 12477</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">End concurrency with Ulster CR 32</td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">94.21 mi<br><h4 class="small incr">+ 0.65 mi</h4></td>
-                            <td class="content text-dark small">151.62 km<br><h4 class="small incr">+ 1.05 km</h4></td>
+                            <td class="content text-dark small">94.99 mi<br><h4 class="small incr">+ 0.65 mi</h4></td>
+                            <td class="content text-dark small">152.88 km<br><h4 class="small incr">+ 1.05 km</h4></td>
                             <td class="content text-dark"><a href="../state-highways/ny/32.php">NY-32</a>, Saugerties, New York 12477</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">Start concurrency with NY-32</td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">95.25 mi<br><h4 class="small incr">+ 1.04 mi</h4></td>
-                            <td class="content text-dark small">153.30 km<br><h4 class="small incr">+ 1.68 km</h4></td>
+                            <td class="content text-dark small">96.03 mi<br><h4 class="small incr">+ 1.04 mi</h4></td>
+                            <td class="content text-dark small">154.56 km<br><h4 class="small incr">+ 1.68 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">Burt St, Saugerties, New York 12477</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">95.49 mi<br><h4 class="small incr">+ 0.24 mi</h4></td>
-                            <td class="content text-dark small">153.69 km<br><h4 class="small incr">+ 0.39 km</h4></td>
+                            <td class="content text-dark small">96.27 mi<br><h4 class="small incr">+ 0.24 mi</h4></td>
+                            <td class="content text-dark small">154.95 km<br><h4 class="small incr">+ 0.39 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">Barclay St, Saugerties, New York 12477</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">95.53 mi<br><h4 class="small incr">+ 0.04 mi</h4></td>
-                            <td class="content text-dark small">153.75 km<br><h4 class="small incr">+ 0.06 km</h4></td>
+                            <td class="content text-dark small">96.31 mi<br><h4 class="small incr">+ 0.04 mi</h4></td>
+                            <td class="content text-dark small">155.01 km<br><h4 class="small incr">+ 0.06 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">Church St, Saugerties, New York 12477</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">95.69 mi<br><h4 class="small incr">+ 0.15 mi</h4></td>
-                            <td class="content text-dark small">153.98 km<br><h4 class="small incr">+ 0.23 km</h4></td>
+                            <td class="content text-dark small">96.46 mi<br><h4 class="small incr">+ 0.15 mi</h4></td>
+                            <td class="content text-dark small">155.24 km<br><h4 class="small incr">+ 0.23 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">Hill St, Saugerties, New York 12477</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">95.97 mi<br><h4 class="small incr">+ 0.28 mi</h4></td>
-                            <td class="content text-dark small">154.44 km<br><h4 class="small incr">+ 0.46 km</h4></td>
+                            <td class="content text-dark small">96.75 mi<br><h4 class="small incr">+ 0.28 mi</h4></td>
+                            <td class="content text-dark small">155.70 km<br><h4 class="small incr">+ 0.46 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">Partition St, Saugerties, New York 12477</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">96.40 mi<br><h4 class="small incr">+ 0.43 mi</h4></td>
-                            <td class="content text-dark small">155.14 km<br><h4 class="small incr">+ 0.70 km</h4></td>
+                            <td class="content text-dark small">97.18 mi<br><h4 class="small incr">+ 0.43 mi</h4></td>
+                            <td class="content text-dark small">156.40 km<br><h4 class="small incr">+ 0.70 km</h4></td>
                             <td class="content text-dark"><a href="../state-highways/ny/32.php">NY-32 - Main St</a>, Saugerties, New York 12477 (WB)<br>US-9W - Main St, Saugerties, New York 12477 (EB)</td>
                             <td class="content text-dark">Main St, Saugerties, New York 12477</td>
                             <td class="content text-dark">End concurrency with NY-32</td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">96.86 mi<br><h4 class="small incr">+ 0.46 mi</h4></td>
-                            <td class="content text-dark small">155.88 km<br><h4 class="small incr">+ 0.74 km</h4></td>
+                            <td class="content text-dark small">97.64 mi<br><h4 class="small incr">+ 0.46 mi</h4></td>
+                            <td class="content text-dark small">157.14 km<br><h4 class="small incr">+ 0.74 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">Malden Ave, Saugerties, New York 12477</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">97.13 mi<br><h4 class="small incr">+ 0.27 mi</h4></td>
-                            <td class="content text-dark small">156.32 km<br><h4 class="small incr">+ 0.44 km</h4></td>
+                            <td class="content text-dark small">97.91 mi<br><h4 class="small incr">+ 0.27 mi</h4></td>
+                            <td class="content text-dark small">157.58 km<br><h4 class="small incr">+ 0.44 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">N US-9W, Saugerties, New York 12477</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">98.41 mi<br><h4 class="small incr">+ 1.28 mi</h4></td>
-                            <td class="content text-dark small">158.38 km<br><h4 class="small incr">+ 2.06 km</h4></td>
+                            <td class="content text-dark small">99.19 mi<br><h4 class="small incr">+ 1.28 mi</h4></td>
+                            <td class="content text-dark small">159.64 km<br><h4 class="small incr">+ 2.06 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ul/34">Ulster CR 34 - Malden Tpke</a>, Saugerties, New York 12477</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">100.78 mi<br><h4 class="small incr">+ 2.37 mi</h4></td>
-                            <td class="content text-dark small">162.19 km<br><h4 class="small incr">+ 3.81 km</h4></td>
+                            <td class="content text-dark small">101.56 mi<br><h4 class="small incr">+ 2.37 mi</h4></td>
+                            <td class="content text-dark small">163.45 km<br><h4 class="small incr">+ 3.81 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">N US-9W, Catskill, New York 12414</td>
                             <td class="content text-dark">End Ulster County<br>Start Greene County</td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">106.87 mi<br><h4 class="small incr">+ 6.09 mi</h4></td>
-                            <td class="content text-dark small">171.98 km<br><h4 class="small incr">+ 9.79 km</h4></td>
+                            <td class="content text-dark small">107.65 mi<br><h4 class="small incr">+ 6.09 mi</h4></td>
+                            <td class="content text-dark small">173.24 km<br><h4 class="small incr">+ 9.79 km</h4></td>
                             <td class="content text-dark"><a href="../state-highways/ny/23.php/nysr23a">NY-23A</a>, Catskill, New York 12414 (WB)<br>US-9W - W Bridge St, Catskill, New York 12414 (EB)</td>
                             <td class="content text-dark">W Bridge St, Catskill, New York 12414</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">107.43 mi<br><h4 class="small incr">+ 0.56 mi</h4></td>
-                            <td class="content text-dark small">172.88 km<br><h4 class="small incr">+ 0.90 km</h4></td>
+                            <td class="content text-dark small">108.21 mi<br><h4 class="small incr">+ 0.56 mi</h4></td>
+                            <td class="content text-dark small">174.14 km<br><h4 class="small incr">+ 0.90 km</h4></td>
                             <td class="content text-dark"><a href="../state-highways/ny/385.php">NY-385 - W Bridge Rd</a>, Catskill, New York 12414</td>
                             <td class="content text-dark">Maple Ave, Catskill, New York 12414</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">108.43 mi<br><h4 class="small incr">+ 1.00 mi</h4></td>
-                            <td class="content text-dark small">174.49 km<br><h4 class="small incr">+ 1.61 km</h4></td>
+                            <td class="content text-dark small">109.21 mi<br><h4 class="small incr">+ 1.00 mi</h4></td>
+                            <td class="content text-dark small">175.75 km<br><h4 class="small incr">+ 1.61 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">N US-9W, Catskill, New York 12414</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">108.65 mi<br><h4 class="small incr">+ 0.22 mi</h4></td>
-                            <td class="content text-dark small">174.85 km<br><h4 class="small incr">+ 0.36 km</h4></td>
+                            <td class="content text-dark small">109.43 mi<br><h4 class="small incr">+ 0.22 mi</h4></td>
+                            <td class="content text-dark small">176.11 km<br><h4 class="small incr">+ 0.36 km</h4></td>
                             <td class="content text-dark"><a href="../state-highways/ny/23.php">NY-23</a>, Catskill, New York 12414</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">108.72 mi<br><h4 class="small incr">+ 0.07 mi</h4></td>
-                            <td class="content text-dark small">174.96 km<br><h4 class="small incr">+ 0.11 km</h4></td>
+                            <td class="content text-dark small">109.50 mi<br><h4 class="small incr">+ 0.07 mi</h4></td>
+                            <td class="content text-dark small">176.22 km<br><h4 class="small incr">+ 0.11 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ref/910.php/nyrr910p">NY-910P</a>, Catskill, New York 12414</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">109.76 mi<br><h4 class="small incr">+ 1.04 mi</h4></td>
-                            <td class="content text-dark small">176.63 km<br><h4 class="small incr">+ 1.67 km</h4></td>
+                            <td class="content text-dark small">110.54 mi<br><h4 class="small incr">+ 1.04 mi</h4></td>
+                            <td class="content text-dark small">177.89 km<br><h4 class="small incr">+ 1.67 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">N US-9W, Athens, New York 12015</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">109.76 mi<br><h4 class="small incr">+ 0.97 mi</h4></td>
-                            <td class="content text-dark small">176.63 km<br><h4 class="small incr">+ 1.57 km</h4></td>
+                            <td class="content text-dark small">111.51 mi<br><h4 class="small incr">+ 0.97 mi</h4></td>
+                            <td class="content text-dark small">179.46 km<br><h4 class="small incr">+ 1.57 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/gr/74.php">Greene CR 74 - Leeds Rd</a>, Athens, New York 12015</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">111.96 mi<br><h4 class="small incr">+ 2.20 mi</h4></td>
-                            <td class="content text-dark small">180.17 km<br><h4 class="small incr">+ 3.54 km</h4></td>
+                            <td class="content text-dark small">113.71 mi<br><h4 class="small incr">+ 2.20 mi</h4></td>
+                            <td class="content text-dark small">183.00 km<br><h4 class="small incr">+ 3.54 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/gr/28.php">Greene CR 28 - Schoharie Tpke</a>, Athens, New York 12015</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">113.16 mi<br><h4 class="small incr">+ 1.20 mi</h4></td>
-                            <td class="content text-dark small">182.10 km<br><h4 class="small incr">+ 1.93 km</h4></td>
+                            <td class="content text-dark small">114.91 mi<br><h4 class="small incr">+ 1.20 mi</h4></td>
+                            <td class="content text-dark small">184.93 km<br><h4 class="small incr">+ 1.93 km</h4></td>
                             <td class="content text-dark">N US-9W, Coxsackie, New York 12192</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">114.58 mi<br><h4 class="small incr">+ 1.42 mi</h4></td>
-                            <td class="content text-dark small">184.39 km<br><h4 class="small incr">+ 2.29 km</h4></td>
+                            <td class="content text-dark small">116.33 mi<br><h4 class="small incr">+ 1.42 mi</h4></td>
+                            <td class="content text-dark small">187.22 km<br><h4 class="small incr">+ 2.29 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/gr/49.php">Greene CR 49 - Greene Lake Rd</a>, Coxsackie, New York 12192</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">115.38 mi<br><h4 class="small incr">+ 0.80 mi</h4></td>
-                            <td class="content text-dark small">185.68 km<br><h4 class="small incr">+ 1.29 km</h4></td>
+                            <td class="content text-dark small">117.13 mi<br><h4 class="small incr">+ 0.80 mi</h4></td>
+                            <td class="content text-dark small">188.51 km<br><h4 class="small incr">+ 1.29 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/gr/42.php">Greene CR 42 - Peter Bronk Rd</a>, Coxsackie, New York 12192</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">115.85 mi<br><h4 class="small incr">+ 0.47 mi</h4></td>
-                            <td class="content text-dark small">186.43 km<br><h4 class="small incr">+ 0.75 km</h4></td>
+                            <td class="content text-dark small">117.60 mi<br><h4 class="small incr">+ 0.47 mi</h4></td>
+                            <td class="content text-dark small">189.26 km<br><h4 class="small incr">+ 0.75 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/gr/42.php">Greene CR 42 - Peter Bronk Rd</a>, Coxsackie, New York 12192</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">116.05 mi<br><h4 class="small incr">+ 0.20 mi</h4></td>
-                            <td class="content text-dark small">186.75 km<br><h4 class="small incr">+ 0.32 km</h4></td>
+                            <td class="content text-dark small">117.80 mi<br><h4 class="small incr">+ 0.20 mi</h4></td>
+                            <td class="content text-dark small">189.58 km<br><h4 class="small incr">+ 0.32 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/gr/9.php">Greene CR 9 - Plank Rd</a>, Coxsackie, New York 12192</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">117.14 mi<br><h4 class="small incr">+ 1.09 mi</h4></td>
-                            <td class="content text-dark small">188.51 km<br><h4 class="small incr">+ 1.76 km</h4></td>
+                            <td class="content text-dark small">118.89 mi<br><h4 class="small incr">+ 1.09 mi</h4></td>
+                            <td class="content text-dark small">191.34 km<br><h4 class="small incr">+ 1.76 km</h4></td>
                             <td class="content text-dark"><a href="../state-highways/ny/81.php">NY-81</a>, Coxsackie, New York 12192 (WB)<br><a href="../state-highways/ny/385.php">NY-385</a>, Coxsackie, New York 12192 (EB)</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">117.30 mi<br><h4 class="small incr">+ 0.16 mi</h4></td>
-                            <td class="content text-dark small">188.76 km<br><h4 class="small incr">+ 0.25 km</h4></td>
+                            <td class="content text-dark small">119.05 mi<br><h4 class="small incr">+ 0.16 mi</h4></td>
+                            <td class="content text-dark small">191.59 km<br><h4 class="small incr">+ 0.25 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ref/910.php#nyrr910u">NY-910U - Mansion St Ext</a>, Coxsackie, New York 12192</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">118.36 mi<br><h4 class="small incr">+ 1.06 mi</h4></td>
-                            <td class="content text-dark small">190.47 km<br><h4 class="small incr">+ 1.71 km</h4></td>
+                            <td class="content text-dark small">120.11 mi<br><h4 class="small incr">+ 1.06 mi</h4></td>
+                            <td class="content text-dark small">193.30 km<br><h4 class="small incr">+ 1.71 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">N US-9W, New Baltimore, New York 12087</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">118.58 mi<br><h4 class="small incr">+ 0.22 mi</h4></td>
-                            <td class="content text-dark small">190.82 km<br><h4 class="small incr">+ 0.35 km</h4></td>
+                            <td class="content text-dark small">120.33 mi<br><h4 class="small incr">+ 0.22 mi</h4></td>
+                            <td class="content text-dark small">193.65 km<br><h4 class="small incr">+ 0.35 km</h4></td>
                             <td class="content text-dark"><a href="../interstates/ny-87.php">I-87 - New York State Trwy</a>, New Baltimore, New York 12087</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">119.34 mi<br><h4 class="small incr">+ 0.76 mi</h4></td>
-                            <td class="content text-dark small">192.05 km<br><h4 class="small incr">+ 1.23 km</h4></td>
+                            <td class="content text-dark small">121.09 mi<br><h4 class="small incr">+ 0.76 mi</h4></td>
+                            <td class="content text-dark small">194.88 km<br><h4 class="small incr">+ 1.23 km</h4></td>
                             <td class="content text-dark"><a href="../interstates/ny-87.php">I-87 - New York State Trwy</a>, New Baltimore, New York 12087</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">121.51 mi<br><h4 class="small incr">+ 2.17 mi</h4></td>
-                            <td class="content text-dark small">195.54 km<br><h4 class="small incr">+ 3.49 km</h4></td>
+                            <td class="content text-dark small">123.26 mi<br><h4 class="small incr">+ 2.17 mi</h4></td>
+                            <td class="content text-dark small">198.37 km<br><h4 class="small incr">+ 3.49 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/gr/51.php">Greene CR 51 - Medway Rd</a>, New Baltimore, New York 12087</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">121.64 mi<br><h4 class="small incr">+ 0.13 mi</h4></td>
-                            <td class="content text-dark small">195.75 km<br><h4 class="small incr">+ 0.21 km</h4></td>
+                            <td class="content text-dark small">123.39 mi<br><h4 class="small incr">+ 0.13 mi</h4></td>
+                            <td class="content text-dark small">198.58 km<br><h4 class="small incr">+ 0.21 km</h4></td>
                             <td class="content text-dark"><a href="../state-highways/ny/144.php">NY-144</a>, New Baltimore, New York 12087</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">124.09 mi<br><h4 class="small incr">+ 2.45 mi</h4></td>
-                            <td class="content text-dark small">199.69 km<br><h4 class="small incr">+ 3.94 km</h4></td>
+                            <td class="content text-dark small">125.84 mi<br><h4 class="small incr">+ 2.45 mi</h4></td>
+                            <td class="content text-dark small">202.52 km<br><h4 class="small incr">+ 3.94 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">N US-9W, Coeymans, New York 12143</td>
                             <td class="content text-dark">End Greene County<br>Start Albany County</td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">124.63 mi<br><h4 class="small incr">+ 0.54 mi</h4></td>
-                            <td class="content text-dark small">200.55 km<br><h4 class="small incr">+ 0.86 km</h4></td>
+                            <td class="content text-dark small">126.38 mi<br><h4 class="small incr">+ 0.54 mi</h4></td>
+                            <td class="content text-dark small">203.38 km<br><h4 class="small incr">+ 0.86 km</h4></td>
                             <td class="content text-dark"><a href="../state-highways/ny/143.php">NY-143 - Martins Hill Rd (WB) / Main St (EB)</a>, Coeymans, New York 12143</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">126.23 mi<br><h4 class="small incr">+ 1.60 mi</h4></td>
-                            <td class="content text-dark small">203.12 km<br><h4 class="small incr">+ 2.57 km</h4></td>
+                            <td class="content text-dark small">127.98 mi<br><h4 class="small incr">+ 1.60 mi</h4></td>
+                            <td class="content text-dark small">205.95 km<br><h4 class="small incr">+ 2.57 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/al/101.php">Albany CR 101 - Undercliff Rd</a>, Coeymans, New York 12143</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">128.74 mi<br><h4 class="small incr">+ 2.51 mi</h4></td>
-                            <td class="content text-dark small">207.17 km<br><h4 class="small incr">+ 4.05 km</h4></td>
+                            <td class="content text-dark small">130.49 mi<br><h4 class="small incr">+ 2.51 mi</h4></td>
+                            <td class="content text-dark small">210.00 km<br><h4 class="small incr">+ 4.05 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">N US-9W, Bethlehem, New York 12158</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">130.35 mi<br><h4 class="small incr">+ 1.61 mi</h4></td>
-                            <td class="content text-dark small">209.76 km<br><h4 class="small incr">+ 2.59 km</h4></td>
+                            <td class="content text-dark small">132.10 mi<br><h4 class="small incr">+ 1.61 mi</h4></td>
+                            <td class="content text-dark small">212.59 km<br><h4 class="small incr">+ 2.59 km</h4></td>
                             <td class="content text-dark"><a href="../state-highways/ny/396.php">NY-396 - Bridge St (WB) / Maple Ave (EB)</a>, Bethlehem, New York 12158</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">131.08 mi<br><h4 class="small incr">+ 0.73 mi</h4></td>
-                            <td class="content text-dark small">210.93 km<br><h4 class="small incr">+ 1.17 km</h4></td>
+                            <td class="content text-dark small">132.83 mi<br><h4 class="small incr">+ 0.73 mi</h4></td>
+                            <td class="content text-dark small">213.76 km<br><h4 class="small incr">+ 1.17 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/al/55.php">Albany CR 55 - Creble Rd</a>, Bethlehem, New York 12158</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">132.21 mi<br><h4 class="small incr">+ 1.13 mi</h4></td>
-                            <td class="content text-dark small">212.74 km<br><h4 class="small incr">+ 1.81 km</h4></td>
+                            <td class="content text-dark small">133.96 mi<br><h4 class="small incr">+ 1.13 mi</h4></td>
+                            <td class="content text-dark small">215.57 km<br><h4 class="small incr">+ 1.81 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/al/53.php">Albany CR 53 - Jericho Rd</a>, Bethlehem, New York 12158</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">134.31 mi<br><h4 class="small incr">+ 2.10 mi</h4></td>
-                            <td class="content text-dark small">216.12 km<br><h4 class="small incr">+ 3.38 km</h4></td>
+                            <td class="content text-dark small">136.06 mi<br><h4 class="small incr">+ 2.10 mi</h4></td>
+                            <td class="content text-dark small">218.95 km<br><h4 class="small incr">+ 3.38 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ref/910.php#nyrr910a">NY-910A - Feura Bush Rd (WB) / Glenmont Rd (EB)</a>, Bethlehem, New York 12158</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">135.24 mi<br><h4 class="small incr">+ 0.93 mi</h4></td>
-                            <td class="content text-dark small">217.61 km<br><h4 class="small incr">+ 1.49 km</h4></td>
+                            <td class="content text-dark small">136.99 mi<br><h4 class="small incr">+ 0.93 mi</h4></td>
+                            <td class="content text-dark small">220.44 km<br><h4 class="small incr">+ 1.49 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ref/913.php#nyrr913j">NY-913J</a>, Bethlehem, New York 12158</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">135.64 mi<br><h4 class="small incr">+ 0.40 mi</h4></td>
-                            <td class="content text-dark small">218.27 km<br><h4 class="small incr">+ 0.66 km</h4></td>
+                            <td class="content text-dark small">137.39 mi<br><h4 class="small incr">+ 0.40 mi</h4></td>
+                            <td class="content text-dark small">221.10 km<br><h4 class="small incr">+ 0.66 km</h4></td>
                             <td class="content text-dark"><a href="../state-highways/ny/32.php">NY-32 - Delmar Byp</a>, Bethlehem, New York 12158</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">Start concurrency with NY-32</td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">135.76 mi<br><h4 class="small incr">+ 0.12 mi</h4></td>
-                            <td class="content text-dark small">218.46 km<br><h4 class="small incr">+ 0.19 km</h4></td>
+                            <td class="content text-dark small">137.51 mi<br><h4 class="small incr">+ 0.12 mi</h4></td>
+                            <td class="content text-dark small">221.29 km<br><h4 class="small incr">+ 0.19 km</h4></td>
                             <td class="content text-dark"><a href="../interstates/ny-87.php">I-87 - New York State Trwy</a>, Bethlehem, New York 12158</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">135.84 mi<br><h4 class="small incr">+ 0.08 mi</h4></td>
-                            <td class="content text-dark small">218.59 km<br><h4 class="small incr">+ 0.13 km</h4></td>
+                            <td class="content text-dark small">137.59 mi<br><h4 class="small incr">+ 0.08 mi</h4></td>
+                            <td class="content text-dark small">221.42 km<br><h4 class="small incr">+ 0.13 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ref/913.php#nyrr913h">NY-913H</a>, Bethlehem, New York 12158</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">135.90 mi<br><h4 class="small incr">+ 0.06 mi</h4></td>
-                            <td class="content text-dark small">218.69 km<br><h4 class="small incr">+ 0.10 km</h4></td>
+                            <td class="content text-dark small">137.65 mi<br><h4 class="small incr">+ 0.06 mi</h4></td>
+                            <td class="content text-dark small">221.52 km<br><h4 class="small incr">+ 0.10 km</h4></td>
                             <td class="content text-dark"><a href="../state-highways/ny/32.php">NY-32 - Corning Hill Rd</a>, Bethlehem, New York 12158</td>
                             <td class="content text-dark">Southern Blvd, Bethlehem, New York 12158</td>
                             <td class="content text-dark">End concurrency with NY-32</td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">136.23 mi<br><h4 class="small incr">+ 0.33 mi</h4></td>
-                            <td class="content text-dark small">219.22 km<br><h4 class="small incr">+ 0.53 km</h4></td>
+                            <td class="content text-dark small">137.98 mi<br><h4 class="small incr">+ 0.33 mi</h4></td>
+                            <td class="content text-dark small">222.05 km<br><h4 class="small incr">+ 0.53 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">Southern Blvd, Albany, New York 12208</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">136.74 mi<br><h4 class="small incr">+ 0.51 mi</h4></td>
-                            <td class="content text-dark small">220.04 km<br><h4 class="small incr">+ 0.82 km</h4></td>
+                            <td class="content text-dark small">138.49 mi<br><h4 class="small incr">+ 0.51 mi</h4></td>
+                            <td class="content text-dark small">222.87 km<br><h4 class="small incr">+ 0.82 km</h4></td>
                             <td class="content text-dark"><a href="../interstates/auxiliary/ny-787.php">I-787</a>, Albany, New York 12208</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">136.80 mi<br><h4 class="small incr">+ 0.06 mi</h4></td>
-                            <td class="content text-dark small">220.13 km<br><h4 class="small incr">+ 0.09 km</h4></td>
+                            <td class="content text-dark small">138.55 mi<br><h4 class="small incr">+ 0.06 mi</h4></td>
+                            <td class="content text-dark small">222.96 km<br><h4 class="small incr">+ 0.09 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ref/912.php#nyrr912s">NY-912S</a>, Albany, New York 12208</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">136.98 mi<br><h4 class="small incr">+ 0.18 mi</h4></td>
-                            <td class="content text-dark small">220.43 km<br><h4 class="small incr">+ 0.30 km</h4></td>
+                            <td class="content text-dark small">138.73 mi<br><h4 class="small incr">+ 0.18 mi</h4></td>
+                            <td class="content text-dark small">223.26 km<br><h4 class="small incr">+ 0.30 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">McCarty Ave, Albany, New York 12208</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">137.04 mi<br><h4 class="small incr">+ 0.06 mi</h4></td>
-                            <td class="content text-dark small">220.53 km<br><h4 class="small incr">+ 0.10 km</h4></td>
+                            <td class="content text-dark small">138.79 mi<br><h4 class="small incr">+ 0.06 mi</h4></td>
+                            <td class="content text-dark small">223.36 km<br><h4 class="small incr">+ 0.10 km</h4></td>
                             <td class="content text-dark"><a href="../secondary-roads/ny/ref/912.php#nyrr912s">NY-912S</a>, Albany, New York 12208</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">137.18 mi<br><h4 class="small incr">+ 0.14 mi</h4></td>
-                            <td class="content text-dark small">220.73 km<br><h4 class="small incr">+ 0.20 km</h4></td>
+                            <td class="content text-dark small">138.93 mi<br><h4 class="small incr">+ 0.14 mi</h4></td>
+                            <td class="content text-dark small">223.59 km<br><h4 class="small incr">+ 0.23 km</h4></td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">Southern Blvd, Albany, New York 12208</td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">137.36 mi<br><h4 class="small incr">+ 0.18 mi</h4></td>
-                            <td class="content text-dark small">221.03 km<br><h4 class="small incr">+ 0.30 km</h4></td>
+                            <td class="content text-dark small">139.11 mi<br><h4 class="small incr">+ 0.18 mi</h4></td>
+                            <td class="content text-dark small">223.89 km<br><h4 class="small incr">+ 0.30 km</h4></td>
                             <td class="content text-dark">US-9W - Southern Blvd, Albany, New York 12208</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark"></td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">137.58 mi<br><h4 class="small incr">+ 0.22 mi</h4></td>
-                            <td class="content text-dark small">221.38 km<br><h4 class="small incr">+ 0.35 km</h4></td>
+                            <td class="content text-dark small">139.33 mi<br><h4 class="small incr">+ 0.22 mi</h4></td>
+                            <td class="content text-dark small">224.24 km<br><h4 class="small incr">+ 0.35 km</h4></td>
                             <td class="content text-dark"><a href="../state-highways/ny/443.php">NY-443 - Delaware Ave</a>, Albany, New York 12208 (WB)<br>US-9W - Delaware Ave (concurrent with <a href="../state-highways/ny/443.php">NY-443</a>), Albany, New York 12208 (EB)</td>
                             <td class="content text-dark">Delaware Ave, Albany, New York 12208</td>
                             <td class="content text-dark">Start concurrency with NY-443</td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">138.93 mi<br><h4 class="small incr">+ 1.35 mi</h4></td>
-                            <td class="content text-dark small">223.55 km<br><h4 class="small incr">+ 2.17 km</h4></td>
+                            <td class="content text-dark small">140.68 mi<br><h4 class="small incr">+ 1.35 mi</h4></td>
+                            <td class="content text-dark small">226.41 km<br><h4 class="small incr">+ 2.17 km</h4></td>
                             <td class="content text-dark"><a href="20.php">US-20 - Madison Ave</a>, Albany, New York 12208</td>
                             <td class="content text-dark">Lark St, Albany, New York 12208</td>
                             <td class="content text-dark">End concurrency with NY-443</td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">139.30 mi<br><h4 class="small incr">+ 0.37 mi</h4></td>
-                            <td class="content text-dark small">224.15 km<br><h4 class="small incr">+ 0.60 km</h4></td>
+                            <td class="content text-dark small">141.05 mi<br><h4 class="small incr">+ 0.37 mi</h4></td>
+                            <td class="content text-dark small">227.01 km<br><h4 class="small incr">+ 0.60 km</h4></td>
                             <td class="content text-dark"><a href="../state-highways/ny/5.php">NY-5 - Central Ave (WB) / Washington Ave (EB)</a>, Albany, New York 12208</td>
                             <td class="content text-dark">Lark St, Albany, New York 12208</td>
                             <td class="content text-dark">End concurrency with NY-443</td>
                         </tr>
                         <tr>
-                            <td class="content text-dark small">139.58 mi<br><h4 class="small incr">+ 0.28 mi</h4></td>
-                            <td class="content text-dark small">224.60 km<br><h4 class="small incr">+ 0.45 km</h4></td>
+                            <td class="content text-dark small">141.33 mi<br><h4 class="small incr">+ 0.28 mi</h4></td>
+                            <td class="content text-dark small">227.46 km<br><h4 class="small incr">+ 0.45 km</h4></td>
                             <td class="content text-dark"><a href="#nyus9">US-9 - Clinton Ave</a>, Albany, New York 12208</td>
                             <td class="content text-dark"></td>
                             <td class="content text-dark">End US-9W in New York<br>End Albany County<br>End of Alternate Route</td>
@@ -5801,4 +5801,7 @@
                 </section>
             </section>
             <?php include "../../static/bottom.php"; ?>
+
+
+
 

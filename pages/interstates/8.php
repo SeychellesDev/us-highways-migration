@@ -249,7 +249,7 @@
                     <td class="content text-dark small">108.38 km<br><h4 class="small incr">+ 3.11 km</h4></td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">Kumeyaay Hwy, Jacumba Hot Springs, California 91934</td>
-                    <td class="content text-dark">Exit 65</td>
+                    <td class="content text-dark"></td>
                 </tr>
                 <tr>
                     <td class="content text-dark small">77.24 mi<br><h4 class="small incr">+ 9.91 mi</h4></td>
@@ -286,12 +286,194 @@
                     <td class="content text-dark">Kumeyaay Hwy, Ocotillo, California 92259</td>
                     <td class="content text-dark">End San Diego County<br>Start Imperial County</td>
                 </tr>
+                <tr>
+                    <td class="content text-dark small">87.08 mi<br><h4 class="small incr">+ 7.16 mi</h4></td>
+                    <td class="content text-dark small">140.14 km<br><h4 class="small incr">+ 11.51 km</h4></td>
+                    <td class="content text-dark"><a href="../state-highways/ca/98.php">CA-98 - Yuha Cutoff</a>, Ocotillo, California 92259</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Exit 87</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">88.89 mi<br><h4 class="small incr">+ 1.81 mi</h4></td>
+                    <td class="content text-dark small">143.06 km<br><h4 class="small incr">+ 2.92 km</h4></td>
+                    <td class="content text-dark"><a href="../secondary-roads/ca/s/2.php">CA CR S2 - N Imperial Hwy</a>, Ocotillo, California 92259</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Exit 89</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">100.42 mi<br><h4 class="small incr">+ 11.53 mi</h4></td>
+                    <td class="content text-dark small">161.61 km<br><h4 class="small incr">+ 18.55 km</h4></td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Kumeyaay Hwy, El Centro, California 92243</td>
+                    <td class="content text-dark"></td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">106.86 mi<br><h4 class="small incr">+ 6.44 mi</h4></td>
+                    <td class="content text-dark small">171.97 km<br><h4 class="small incr">+ 10.36 km</h4></td>
+                    <td class="content text-dark"><a href="../secondary-roads/ca/s/29.php">CA CR S29 - Drew Rd</a>, El Centro, California 92243</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Exit 107</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">110.91 mi<br><h4 class="small incr">+ 4.05 mi</h4></td>
+                    <td class="content text-dark small">178.49 km<br><h4 class="small incr">+ 6.52 km</h4></td>
+                    <td class="content text-dark"><a href="../secondary-roads/ca/s/30.php">CA CR S30 - Forrester Rd</a>, El Centro, California 92243</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Exit 111</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">113.88 mi<br><h4 class="small incr">+ 2.97 mi</h4></td>
+                    <td class="content text-dark small">183.27 km<br><h4 class="small incr">+ 4.78 km</h4></td>
+                    <td class="content text-dark"><a href="#cai8busim">I-8 Business - Imperial Ave</a>, El Centro, California 92243</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Exit 114</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">114.89 mi<br><h4 class="small incr">+ 1.01 mi</h4></td>
+                    <td class="content text-dark small">184.89 km<br><h4 class="small incr">+ 1.62 km</h4></td>
+                    <td class="content text-dark"><a href="../state-highways/ca/86.php">CA-86 - S 4th St</a>, El Centro, California 92243 (SB)<br><a href="#cai8busim">I-8 Business - S 4th St</a> (concurrent with <a href="../state-highways/ca/86.php">CA-86</a>), El Centro, California 92243 (NB)</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Exit 115</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">115.88 mi<br><h4 class="small incr">+ 0.99 mi</h4></td>
+                    <td class="content text-dark small">186.48 km<br><h4 class="small incr">+ 1.59 km</h4></td>
+                    <td class="content text-dark"><a href="../secondary-roads/ca/s/31.php">CA CR S31 - S Dogwood Rd</a>, El Centro, California 92243</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Exit 116</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">117.86 mi<br><h4 class="small incr">+ 1.98 mi</h4></td>
+                    <td class="content text-dark small">189.66 km<br><h4 class="small incr">+ 3.18 km</h4></td>
+                    <td class="content text-dark"><a href="../state-highways/ca/111.php">CA-111 (SB) / Imperial Valley Pioneers Expy</a>, El Centro, California 92243</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Exit 118A/118B</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">119.82 mi<br><h4 class="small incr">+ 1.96 mi</h4></td>
+                    <td class="content text-dark small">192.82 km<br><h4 class="small incr">+ 3.16 km</h4></td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Kumeyaay Hwy, Holtville, California 92250</td>
+                    <td class="content text-dark"></td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">124.68 mi<br><h4 class="small incr">+ 4.86 mi</h4></td>
+                    <td class="content text-dark small">200.65 km<br><h4 class="small incr">+ 7.83 km</h4></td>
+                    <td class="content text-dark"><a href="../state-highways/ca/7.php">CA-7 - Holtville Orchard Rd</a>, Holtville, California 92250 (SB)<br><a href="../secondary-roads/ca/s/32.php">CA CR S32 - Orchard Rd</a>, Holtville, California 92250 (NB)</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Exit 125</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">129.38 mi<br><h4 class="small incr">+ 4.70 mi</h4></td>
+                    <td class="content text-dark small">208.22 km<br><h4 class="small incr">+ 7.57 km</h4></td>
+                    <td class="content text-dark"><a href="../secondary-roads/ca/s/33.php">CA CR S33 - Miller Rd</a>, Holtville, California 92250</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark"></td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">130.38 mi<br><h4 class="small incr">+ 1.00 mi</h4></td>
+                    <td class="content text-dark small">209.83 km<br><h4 class="small incr">+ 1.61 km</h4></td>
+                    <td class="content text-dark"><a href="../state-highways/ca/115.php">CA-115 - Evan Hewes Hwy</a>, Holtville, California 92250</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Exit 131</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">142.61 mi<br><h4 class="small incr">+ 12.23 mi</h4></td>
+                    <td class="content text-dark small">229.51 km<br><h4 class="small incr">+ 19.68 km</h4></td>
+                    <td class="content text-dark"><a href="../state-highways/ca/98.php">CA-98</a>, Holtville, California 92250</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Exit 143</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">145.49 mi<br><h4 class="small incr">+ 2.88 mi</h4></td>
+                    <td class="content text-dark small">234.15 km<br><h4 class="small incr">+ 4.64 km</h4></td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">James D. Schultz Memorial Fwy, Holtville, California 92250</td>
+                    <td class="content text-dark"></td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">148.94 mi<br><h4 class="small incr">+ 3.45 mi</h4></td>
+                    <td class="content text-dark small">239.70 km<br><h4 class="small incr">+ 5.55 km</h4></td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">James D. Schultz Memorial Fwy, Winterhaven, California 92283</td>
+                    <td class="content text-dark"></td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">150.51 mi<br><h4 class="small incr">+ 1.57 mi</h4></td>
+                    <td class="content text-dark small">242.22 km<br><h4 class="small incr">+ 2.52 km</h4></td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Kumeyaay Hwy, Winterhaven, California 92283</td>
+                    <td class="content text-dark"></td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">158.54 mi<br><h4 class="small incr">+ 8.03 mi</h4></td>
+                    <td class="content text-dark small">255.14 km<br><h4 class="small incr">+ 12.92 km</h4></td>
+                    <td class="content text-dark"><a href="../secondary-roads/ca/s/34.php">CA CR S34 - Ogilby Rd</a>, Winterhaven, California 92283</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Exit 159</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">165.44 mi<br><h4 class="small incr">+ 6.90 mi</h4></td>
+                    <td class="content text-dark small">266.24 km<br><h4 class="small incr">+ 11.10 km</h4></td>
+                    <td class="content text-dark"><a href="../secondary-roads/ca/s/24.php">CA CR S24 - Araz Rd</a>, Winterhaven, California 92283</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Exit 166</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">169.67 mi<br><h4 class="small incr">+ 4.23 mi</h4></td>
+                    <td class="content text-dark small">273.05 km<br><h4 class="small incr">+ 6.81 km</h4></td>
+                    <td class="content text-dark"><a href="#caazi8busimyu">I-8 Business - Winterhaven Dr</a>, Winterhaven, California 92283</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Exit 170</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">171.23 mi<br><h4 class="small incr">+ 1.56 mi</h4></td>
+                    <td class="content text-dark small">275.57 km<br><h4 class="small incr">+ 2.52 km</h4></td>
+                    <td class="content text-dark"><a href="#caazi8busimyu">I-8 Business - Winterhaven Dr</a>, Winterhaven, California 92283</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Exit 172</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">171.71 mi<br><h4 class="small incr">+ 0.48 mi</h4></td>
+                    <td class="content text-dark small">276.34 km<br><h4 class="small incr">+ 0.77 km</h4></td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">I-8, Yuma, Arizona 85364</td>
+                    <td class="content text-dark">End I-8 in California<br>Start I-8 in Arizona<br>End Imperial County<br>Start Yuma County</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">173.86 mi<br><h4 class="small incr">+ 2.15 mi</h4></td>
+                    <td class="content text-dark small">279.80 km<br><h4 class="small incr">+ 3.46 km</h4></td>
+                    <td class="content text-dark"><a href="../us-highways/95.php">US-95 - E 16th St</a>, Yuma, Arizona 85364</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Exit 2</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">179.28 mi<br><h4 class="small incr">+ 5.42 mi</h4></td>
+                    <td class="content text-dark small">288.52 km<br><h4 class="small incr">+ 8.72 km</h4></td>
+                    <td class="content text-dark"><a href="../state-highways/az/195.php">AZ-195 - Araby Rd</a>, Yuma, Arizona 85364</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Exit 7</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">181.06 mi<br><h4 class="small incr">+ 1.78 mi</h4></td>
+                    <td class="content text-dark small">291.38 km<br><h4 class="small incr">+ 2.86 km</h4></td>
+                    <td class="content text-dark"><a href="#caazi8busimyu">I-8 Business (WB) - N Frontage Rd</a>, Yuma, Arizona 85364</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Exit 7</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">181.43 mi<br><h4 class="small incr">+ 0.37 mi</h4></td>
+                    <td class="content text-dark small">291.97 km<br><h4 class="small incr">+ 0.59 km</h4></td>
+                    <td class="content text-dark"><a href="#caazi8busimyu">I-8 Business (EB) - E 32nd St</a>, Yuma, Arizona 85364</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">Exit 7</td>
+                </tr>
             </tbody>
             <?php include "../../../../static/endtable.php"; ?>
             <hr>
             <section id="sec-cai8bussdsd">
-            <h1 class="header" id="cai8bussdsd">I-8 Business Loop (San Diego)</h1>
-            <h2 class="content text-dark">I-8 Business Loop is a loop in San Diego that services many hotels in the area. It is 2.86 mi, or 4.60 km, long.</h2>
+            <h1 class="header" id="cai8bussdsd">I-8 Business (San Diego)</h1>
+            <h2 class="content text-dark">I-8 Business is a business route in San Diego that services many hotels in the area. It is 2.86 mi, or 4.60 km, long.</h2>
             <h4 class="content text-dark">Note: Mile and Kilometer measurements may not be exact.</h4>
             
             <?php include "../../../../static/table.php"; ?>
@@ -341,7 +523,7 @@
             <?php include "../../../../static/endtable.php"; ?>
             <hr>
             <section id="sec-cai8bussdec">
-            <h1 class="header" id="cai8bussdec">I-8 Business Loop (El Cajon)</h1>
+            <h1 class="header" id="cai8bussdec">I-8 Business (El Cajon)</h1>
             <h2 class="content text-dark">I-8 Business is a business route in El Cajon, California. It is 6.83 mi, or 10.99 km, long.</h2>
             <h4 class="content text-dark">Note: Mile and Kilometer measurements may not be exact.</h4>
             
@@ -420,8 +602,8 @@
             <?php include "../../../../static/endtable.php"; ?>
             <hr>
             <section id="sec-cai8bussdal">
-            <h1 class="header" id="cai8bussdal">I-8 Business Loop (El Cajon)</h1>
-            <h2 class="content text-dark">I-8 Business is a business route in El Cajon, California. It is 6.83 mi, or 10.99 km, long.</h2>
+            <h1 class="header" id="cai8bussdal">I-8 Business (Alpine)</h1>
+            <h2 class="content text-dark">I-8 Business is a business route in Alpine, California. It is 6.83 mi, or 10.99 km, long.</h2>
             <h4 class="content text-dark">Note: Mile and Kilometer measurements may not be exact.</h4>
             
             <?php include "../../../../static/table.php"; ?>
@@ -450,6 +632,64 @@
                     <td class="content text-dark small">3.44 mi<br><h4 class="small incr">+ 0.23 mi</h4></td>
                     <td class="content text-dark small">5.53 km<br><h4 class="small incr">+ 0.37 km</h4></td>
                     <td class="content text-dark"><a href="#i8">I-8 - Kumeyaay Hwy</a>, Alpine, California 91901</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">End of Business Route</td>
+                </tr>
+            </section>
+            <?php include "../../../../static/endtable.php"; ?>
+            <hr>
+            <section id="sec-cai8busim">
+            <h1 class="header" id="cai8busim">I-8 Business (El Centro)</h1>
+            <h2 class="content text-dark">I-8 Business is a business route in El Centro, California. It is 6.83 mi, or 10.99 km, long.</h2>
+            <h4 class="content text-dark">Note: Mile and Kilometer measurements may not be exact.</h4>
+            
+            <?php include "../../../../static/table.php"; ?>
+                <tr>
+                    <td class="content text-dark small">0.00 mi</td>
+                    <td class="content text-dark small">0.00 km</td>
+                    <td class="content text-dark"><a href="#i8">I-8 - Kumeyaay Hwy</a>, El Centro, California 92243</td>
+                    <td class="content text-dark">Imperial Ave, El Centro, California 92243</td>
+                    <td class="content text-dark">Start of Business Route</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">1.76 mi<br><h4 class="small incr">+ 1.76 mi</h4></td>
+                    <td class="content text-dark small">2.84 km<br><h4 class="small incr">+ 2.84 km</h4></td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">N Imperial Ave, El Centro, California 92243</td>
+                    <td class="content text-dark"></td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">2.02 mi<br><h4 class="small incr">+ 0.26 mi</h4></td>
+                    <td class="content text-dark small">3.25 km<br><h4 class="small incr">+ 0.41 km</h4></td>
+                    <td class="content text-dark"><a href="../state-highways/ca/86.php">CA-86 - N Imperial Ave</a>, El Centro, California 92243 (NB)<br><a href="../secondary-roads/ca/s/80.php">CA CR S80 - Adams Ave</a>, El Centro, California 92243 (WB)<br>I-8 Business - Adams Ave (concurrent with <a href="../state-highways/ca/86.php">CA-86</a> & <a href="../secondary-roads/ca/s/80.php">CA CR S80</a>), El Centro, California 92243 (EB)</td>
+                    <td class="content text-dark">Adams Ave, El Centro, California 92243</td>
+                    <td class="content text-dark">Start concurrency with CA-86 & CA CR S80</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">2.89 mi<br><h4 class="small incr">+ 0.87 mi</h4></td>
+                    <td class="content text-dark small">4.66 km<br><h4 class="small incr">+ 1.41 km</h4></td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark">N 4th St, El Centro, California 92243</td>
+                    <td class="content text-dark"></td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">3.21 mi<br><h4 class="small incr">+ 0.32 mi</h4></td>
+                    <td class="content text-dark small">5.18 km<br><h4 class="small incr">+ 0.52 km</h4></td>
+                    <td class="content text-dark"><a href="../secondary-roads/ca/s/80.php">CA CR S80 - Main St</a>, El Centro, California 92243</td>
+                    <td class="content text-dark">S 4th St, El Centro, California 92243</td>
+                    <td class="content text-dark">End concurrency with CA CR S80</td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">4.52 mi<br><h4 class="small incr">+ 1.31 mi</h4></td>
+                    <td class="content text-dark small">7.28 km<br><h4 class="small incr">+ 2.10 km</h4></td>
+                    <td class="content text-dark"><a href="../state-highways/ca/86.php">CA-86 - S 4th St</a>, El Centro, California 92243 (SB)<br><a href="#i8">I-8 - Kumeyaay Hwy</a>, El Centro, California 92243 (WB/EB)</td>
+                    <td class="content text-dark"></td>
+                    <td class="content text-dark"></td>
+                </tr>
+                <tr>
+                    <td class="content text-dark small">4.80 mi<br><h4 class="small incr">+ 0.28 mi</h4></td>
+                    <td class="content text-dark small">7.72 km<br><h4 class="small incr">+ 0.44 km</h4></td>
+                    <td class="content text-dark"><a href="#i8">I-8 - Kumeyaay Hwy</a>, El Centro, California 92243</td>
                     <td class="content text-dark"></td>
                     <td class="content text-dark">End of Business Route</td>
                 </tr>

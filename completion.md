@@ -86,7 +86,7 @@
 
 ### State Highways (19ct)
 
-* [AL-141](pages/state-highways/al/141.php) 11/19/26 - 11/19/26 [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/state-highways/md/378.php]
+* [AL-141](pages/state-highways/al/141.php) 11/19/26 - 11/19/26 [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/state-highways/al/141.php]
 * [MD-378](pages/state-highways/md/378.php) 09/05/25 - 09/03/26 [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/state-highways/md/378.php]
 * [MD-528](pages/state-highways/md/528.php) 09/05/25 - 09/03/26 [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/state-highways/md/528.php]
 * [NJ-18](pages/state-highways/nj/18.php) 06/14/25 - 09/03/26 [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/state-highways/nj/18.php]
@@ -114,11 +114,11 @@
 * [US-206](pages/us-highways/206.php) 06/16/25 - 09/03/26 [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/us-highways/206.php]
 
 ### Interstates (4ct)
-<!-- * I-40 02/16/26 - [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/interstates/95.php] -->
+<!-- * I-40 02/16/26 - [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/interstates/40.php] -->
 * [I-42 (AR)](pages/interstates/ar-42.php) 11/18/26 - 11/18/26 [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/interstates/ar-42.php]
 <!-- * I-95 06/16/25 - [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/interstates/95.php] -->
-* [I-195 (NJ)](pages/interstates/auxiliary/nj-195.php) 06/14/25 - 02/16/25 [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/interstates/auxiliary/nj-195.php]
+* [I-195 (NJ)](pages/interstates/auxiliary/nj-195.php) 06/14/25 - 02/16/26 [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/interstates/auxiliary/nj-195.php]
 * [I-464 (VA)](pages/interstates/auxiliary/va-464.php) 11/17/26 - 11/17/26 [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/interstates/auxiliary/va-464.php]
-* [I-478 (VA)](pages/interstates/auxiliary/ny-478.php) 11/30/26 - 11/30/26 [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/interstates/auxiliary/ny-478.php]
+* [I-478 (NY)](pages/interstates/auxiliary/ny-478.php) 11/30/26 - 11/30/26 [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/interstates/auxiliary/ny-478.php]
 * [I-564 (VA)](pages/interstates/auxiliary/va-564.php) 11/17/26 - 11/17/26 [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/interstates/auxiliary/va-564.php]
 * [I-676 (NJ/PA)](pages/interstates/auxiliary/njpa-676.php) 11/29/26 - 11/30/26 [https://github.com/SeychellesDev/us-highways-migration/commits/main/pages/interstates/auxiliary/njpa-676.php]
